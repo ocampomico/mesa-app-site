@@ -22,6 +22,7 @@ The rest of this page is the detail behind each of those.
 | Account details | Email, name, username, bio, home city, profile photo (if you add one) | Sign-in and your profile |
 | Sign-in data | A user ID from Apple or Google if you sign in with them | Sign-in |
 | Invite status | Whether your account is on the waitlist or let in, the invite code you used and when, and the invite codes you can give out | Opening Mesa to a few people at a time |
+| Age confirmation | That you said you're 18 or older, and when | Mesa is only for adults |
 | Friends | Who your friends are, friend requests you send or get, and people you block | Sharing with friends, and keeping people away from you if you ask |
 | Lists and sharing | Lists you make (name, description, the places on them, who can edit), who each crawl or list is shared with, crawls from other people you save, and "I'm in" on a shared crawl | Lists and sharing |
 | Reports | What you report (a person, a crawl or a list), the reason and anything you add | Reviewing reports and keeping Mesa safe |
@@ -32,6 +33,7 @@ The rest of this page is the detail behind each of those.
 | Browsing signals | Which spots you open and which you swipe away in Wildcard (how often and when last, not where you were) | Better picks; kept 90 days |
 | Searches and crawl requests | What you type into search or "Anything else?" | Answering the request |
 | Crawls you make | The title, description, notes, stops, start point and leaving time of a crawl you build yourself | Your crawls, and sharing them if you choose to |
+| Crash reports | When the app crashes or hits an error: what went wrong, where in the app's code, the app and iOS version and the phone model. Not linked to your account, and without your name, email, location or what you searched for | Finding and fixing bugs; kept up to 90 days |
 | Usage counts | How many requests your account made each day, and how many AI and Google Maps lookups they needed, by type (counts, not what you searched for or looked at) | Knowing how many people use Mesa and what it costs to run; kept 90 days |
 
 We do **not** collect contacts, payment information or advertising identifiers, and we collect no health information other than the allergies and diet you choose to add. We do not track you across other apps or websites, show ads, or sell your data.
@@ -125,6 +127,7 @@ We share data only with service providers that run Mesa for us:
 - **Google Maps (in the app)**: the maps for crawl routes and saved spots are drawn by Google's map software on your phone, which talks to Google directly under [Google's privacy policy](https://policies.google.com/privacy).
 - **Anthropic (Claude AI)**, for AI picks, only if you turn them on. See [AI picks](#ai-picks) for exactly what is sent.
 - **Anthropic and Google Gemini (AI), public place data only**, as described above.
+- **Sentry** receives crash reports (described above), stored in the United States.
 - **Apple / Google sign-in**, if you choose them.
 
 Some things leave Mesa only because you ask them to: "Take me there" and "Open route in Maps" open Apple Maps or Google Maps (you pick) with the names and addresses of the spot or the crawl's stops, sharing a spot, crawl, list or invite code goes through your phone's share sheet, and press links open in your browser.
@@ -150,6 +153,7 @@ Data travels between the app, our server and these providers over encrypted (HTT
 | Crawls you plan but don't save or finish | 7 days |
 | Browsing signals (spots opened or swiped away) | 90 days |
 | Daily usage counts per account | 90 days |
+| Crash reports (Sentry) | Up to 90 days |
 | Server logs (no request contents) | Up to 3 days |
 | Totals not tied to any person, such as how many searches Mesa ran in a day | Up to 400 days |
 | What Anthropic holds from AI picks | Up to 30 days, as described above |
@@ -170,7 +174,7 @@ Depending on where you live, you may have rights to access, correct, export or d
 
 ## Children
 
-Mesa is only for people 18 and older, and we don't knowingly collect data from anyone younger. If you think someone under 18 has made an account, email us and we'll delete it and its data.
+Mesa is only for people 18 and older. The app asks you to confirm your age after you sign in, and we don't knowingly collect data from anyone younger. If you think someone under 18 has made an account, email us and we'll delete it and its data.
 
 ## Changes
 
