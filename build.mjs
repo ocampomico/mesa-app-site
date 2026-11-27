@@ -22,6 +22,7 @@ const strict = process.argv.includes('--strict');
 
 const SITE = 'https://mesamesa.app';
 const EMAIL = 'support@mesamesa.app';
+const APP_STORE = 'https://apps.apple.com/app/id6834204245';
 const API = (process.env.MESA_API_URL || 'https://mesa-api.rdcaabvvaacfm.us-east-1.cs.amazonlightsail.com').replace(/\/$/, '');
 const BUNDLE_ID = 'app.mesamesa.mobile';
 
@@ -153,7 +154,7 @@ tr:last-child td{border-bottom:0}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
 .btn-lg{display:inline-block;padding:14px 24px;border-radius:999px;background:var(--ember);color:var(--on-ember);text-decoration:none;font:600 15px/1 var(--sans)}
 .btn-lg:hover{background:var(--ember-hover)}
-.soon{display:inline-block;padding:13px 22px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font:600 15px/1 var(--sans);color:var(--text)}
+.soon{display:inline-block;text-decoration:none;padding:13px 22px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font:600 15px/1 var(--sans);color:var(--text)}
 .shots{display:flex;gap:22px;overflow-x:auto;padding:48px 24px 44px;margin:0 -24px -20px;scroll-snap-type:x proximity;justify-content:safe center}
 .phone{flex:0 0 auto;width:220px;aspect-ratio:9/19;border-radius:30px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;position:relative;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:400 13px/1.35 var(--sans);color:var(--muted)}
 .phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -281,8 +282,8 @@ const landing = `
 <h1>Find your place at the <em>table.</em></h1>
 <p class="lede">Mesa finds food and drink spots worth your time. From food crawls to date night with friends, explore it all.</p>
 <div class="ctas" id="join">
-<span class="soon">Coming soon to the App Store</span>
-<a class="btn-lg" href="mailto:${EMAIL}?subject=Tell%20me%20when%20Mesa%20launches">Get notified at launch</a>
+<a class="btn-lg" href="${APP_STORE}">Download on the App Store</a>
+<a class="soon" href="mailto:${EMAIL}?subject=Mesa%20invite">Ask for an invite</a>
 </div>
 </section>
 
@@ -316,10 +317,10 @@ ${feature({ id: 'profile', eyebrow: 'Profile', title: 'Everywhere you’ve saved
 
 <section class="closing">
 <h2>Pull up a <em>chair.</em></h2>
-<p class="lede">Mesa is opening up to a few people at a time. Send us a note and we’ll tell you when it’s on the App Store.</p>
+<p class="lede">Mesa is opening up to a few people at a time. Get the app and use an invite code from a friend, or write to us and we’ll send you one.</p>
 <div class="ctas">
-<span class="soon">Coming soon to the App Store</span>
-<a class="btn-lg" href="mailto:${EMAIL}?subject=Tell%20me%20when%20Mesa%20launches">Get notified at launch</a>
+<a class="btn-lg" href="${APP_STORE}">Download on the App Store</a>
+<a class="soon" href="mailto:${EMAIL}?subject=Mesa%20invite">Ask for an invite</a>
 </div>
 </section>
 `;
@@ -456,7 +457,7 @@ const sharePage = page({
 <div id="profile" hidden>
 <h1>A profile <em>on Mesa.</em></h1>
 <p class="lede">Profiles open in the app, for people signed in to Mesa. Open this link on the phone that has Mesa, or get the app first.</p>
-<div class="ctas"><a class="btn-lg" href="/#join">Get Mesa</a></div>
+<div class="ctas"><a class="btn-lg" href="${APP_STORE}">Get Mesa</a></div>
 </div>
 <div id="shared" class="shared" hidden>
 <span class="eyebrow" id="kind"></span>
@@ -466,7 +467,7 @@ const sharePage = page({
 <ol id="places"></ol>
 <p class="fine" id="more" hidden></p>
 <p class="credit" id="credit">Place names and addresses from Google Maps. Tap a place to open it there.</p>
-<div class="ctas"><a class="btn-lg" href="/#join">Get Mesa</a></div>
+<div class="ctas"><a class="btn-lg" href="${APP_STORE}">Get Mesa</a></div>
 <p class="fine">Have Mesa already? Open this link on the phone that has it. The route, hours and photos are in the app.</p>
 </div>
 </section>
