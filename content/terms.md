@@ -1,6 +1,6 @@
 # Mesa Terms of Service
 
-_Effective date: November 13, 2026_
+_Effective date: November 27, 2026_
 
 These terms are the agreement between you and Mesa ("we", "us"), based in California, for using the Mesa app and this website. By creating an account or using Mesa, you agree to them. Our [privacy policy](/privacy/) explains what we collect, who we share it with and how long we keep it, and is part of these terms.
 
@@ -17,7 +17,9 @@ These terms are the agreement between you and Mesa ("we", "us"), based in Califo
 
 ## Who can use Mesa
 
-You need to be at least 18 to use Mesa. Mesa suggests bars and plans crawls that can include drinks, so it isn't meant for anyone younger. By creating an account, you confirm you're 18 or older. If we learn an account belongs to someone under 18, we'll delete it.
+You need to be at least 18 to use Mesa. It's built for adults: you agree to these terms yourself, connect with other people and see what they share. Mesa doesn't ask for your age or check it. By creating an account, you confirm you're 18 or older. If we learn an account belongs to someone under 18, we'll delete it.
+
+Being 18 is enough to use Mesa, not to drink. See [Drinks and crawls](#drinks-and-crawls).
 
 Mesa is invite-only for now. You can create an account without an invite code, but it stays on the waitlist until it has one. We decide when to let accounts in and may stop accepting codes at any time.
 
