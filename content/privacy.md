@@ -22,7 +22,6 @@ The rest of this page is the detail behind each of those.
 | Account details | Email, name, username, bio, home city, profile photo (if you add one) | Sign-in and your profile |
 | Sign-in data | A user ID from Apple or Google if you sign in with them | Sign-in |
 | Invite status | Whether your account is on the waitlist or let in, the invite code you used and when, and the invite codes you can give out | Opening Mesa to a few people at a time |
-| Age confirmation | That you said you're 18 or older, and when | Mesa is only for adults |
 | Friends | Who your friends are, friend requests you send or get, and people you block | Sharing with friends, and keeping people away from you if you ask |
 | Lists and sharing | Lists you make (name, description, the places on them, who can edit), who each crawl or list is shared with, crawls from other people you save, and "I'm in" on a shared crawl | Lists and sharing |
 | Reports | What you report (a person, a crawl or a list), the reason and anything you add | Reviewing reports and keeping Mesa safe |
@@ -174,7 +173,7 @@ Depending on where you live, you may have rights to access, correct, export or d
 
 ## Children
 
-Mesa is only for people 18 and older. The app asks you to confirm your age after you sign in, and we don't knowingly collect data from anyone younger. If you think someone under 18 has made an account, email us and we'll delete it and its data.
+Mesa is only for people 18 and older, and we don't knowingly collect data from anyone younger. If you think someone under 18 has made an account, email us and we'll delete it and its data.
 
 ## Changes
 
