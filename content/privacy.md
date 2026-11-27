@@ -1,6 +1,6 @@
 # Mesa Privacy Policy
 
-_Effective date: November 13, 2026_
+_Effective date: November 27, 2026_
 
 Mesa ("we", "us"), based in California, helps you find food and drink spots and plan crawls. This policy explains what we collect, why, who we share it with, how long we keep it, and the choices you have.
 
@@ -32,7 +32,7 @@ The rest of this page is the detail behind each of those.
 | Browsing signals | Which spots you open and which you swipe away in Wildcard (how often and when last, not where you were) | Better picks; kept 90 days |
 | Searches and crawl requests | What you type into search or "Anything else?" | Answering the request |
 | Crawls you make | The title, description, notes, stops, start point and leaving time of a crawl you build yourself | Your crawls, and sharing them if you choose to |
-| Usage counts | How many requests your account made each day (a number, not what you did) | Knowing how many people use Mesa; kept 90 days |
+| Usage counts | How many requests your account made each day, and how many AI and Google Maps lookups they needed, by type (counts, not what you searched for or looked at) | Knowing how many people use Mesa and what it costs to run; kept 90 days |
 
 We do **not** collect contacts, payment information or advertising identifiers, and we collect no health information other than the allergies and diet you choose to add. We do not track you across other apps or websites, show ads, or sell your data.
 
