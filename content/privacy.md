@@ -1,6 +1,6 @@
 # Mesa Privacy Policy
 
-_Effective date: November 27, 2026_
+_Effective date: November 28, 2026_
 
 Mesa ("we", "us"), based in California, helps you find food and drink spots and plan crawls. This policy explains what we collect, why, who we share it with, how long we keep it, and the choices you have.
 
