@@ -32,6 +32,7 @@ The rest of this page is the detail behind each of those.
 | Browsing signals | Which spots you open and which you swipe away in Wildcard (how often and when last, not where you were) | Better picks; kept 90 days |
 | Searches and crawl requests | What you type into search or "Anything else?" | Answering the request |
 | Crawls you make | The title, description, notes, stops, start point and leaving time of a crawl you build yourself | Your crawls, and sharing them if you choose to |
+| Crash reports | When the app crashes or hits an error: what went wrong, where in the app's code, the app and iOS version and the phone model. Not linked to your account, and without your name, email, location or what you searched for | Finding and fixing bugs; kept up to 90 days |
 | Usage counts | How many requests your account made each day, and how many AI and Google Maps lookups they needed, by type (counts, not what you searched for or looked at) | Knowing how many people use Mesa and what it costs to run; kept 90 days |
 
 We do **not** collect contacts, payment information or advertising identifiers, and we collect no health information other than the allergies and diet you choose to add. We do not track you across other apps or websites, show ads, or sell your data.
@@ -125,6 +126,7 @@ We share data only with service providers that run Mesa for us:
 - **Google Maps (in the app)**: the maps for crawl routes and saved spots are drawn by Google's map software on your phone, which talks to Google directly under [Google's privacy policy](https://policies.google.com/privacy).
 - **Anthropic (Claude AI)**, for AI picks, only if you turn them on. See [AI picks](#ai-picks) for exactly what is sent.
 - **Anthropic and Google Gemini (AI), public place data only**, as described above.
+- **Sentry** receives crash reports (described above), stored in the United States.
 - **Apple / Google sign-in**, if you choose them.
 
 Some things leave Mesa only because you ask them to: "Take me there" and "Open route in Maps" open Apple Maps or Google Maps (you pick) with the names and addresses of the spot or the crawl's stops, sharing a spot, crawl, list or invite code goes through your phone's share sheet, and press links open in your browser.
@@ -150,6 +152,7 @@ Data travels between the app, our server and these providers over encrypted (HTT
 | Crawls you plan but don't save or finish | 7 days |
 | Browsing signals (spots opened or swiped away) | 90 days |
 | Daily usage counts per account | 90 days |
+| Crash reports (Sentry) | Up to 90 days |
 | Server logs (no request contents) | Up to 3 days |
 | Totals not tied to any person, such as how many searches Mesa ran in a day | Up to 400 days |
 | What Anthropic holds from AI picks | Up to 30 days, as described above |
