@@ -83,7 +83,7 @@ No. Mesa steers suggestions away from obvious conflicts, but it can't guarantee 
 
 ### What is Wildcard?
 
-A deck of good spots that are open right now, for when you can't decide. Tap the round card button beside the bottom bar, pick what you're in the mood for, then swipe right to save a spot or left to pass. Tap a card for the full story.
+A deck of good spots that are open right now, for when you can't decide. Tap **Wildcard** in the bottom bar, pick what you're in the mood for, then swipe right to save a spot or left to pass. Tap a card for the full story.
 
 ### I swiped the wrong way
 
