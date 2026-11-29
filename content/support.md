@@ -30,7 +30,7 @@ Yes. Tap the location pill at the top of Explore, then search for a neighborhood
 
 ### How do I change what Mesa suggests?
 
-Tap the round sliders button at the top of Explore, or the Tasting notes card on Profile. Set your vibes, budget, cuisines, allergies and diet, and how far you'll walk or drive. You can add your own words too, like "rooftop" or "dim sum". Your picks update right away.
+Tap the round palette button at the top of Explore, or the Tasting notes card on Profile. Set your vibes, budget, cuisines, allergies and diet, and how far you'll walk or drive. You can add your own words too, like "rooftop" or "dim sum". Your picks update right away.
 
 ### What does the match % mean?
 
@@ -121,11 +121,11 @@ Tap "We crushed this crawl" when you're done. It's added to your stats, along wi
 
 ### Can I share a crawl?
 
-Open the crawl and tap the share button at the top. Pick Friends or Anyone with the link, then "Send the link". Other people see the stops, route and times. They don't see where you started unless you turn on "Show where it starts".
+Your friends can see a crawl once you save it. To change that, open the crawl and tap the share button at the top. Pick Private, Friends or Anyone with the link, and "Send the link" if you want to. Other people see the stops, route and times. They don't see where you started unless you turn on "Show where it starts".
 
 ### Someone shared a crawl with me. What can I do with it?
 
-Save it to keep it on your profile, tap "I'm in" to let them know you're coming, or "Copy to my crawls" to get your own copy. The copy is yours alone and they won't see it.
+Save it to keep it on your profile, tap the heart to like it, tap "I'm in" to let them know you're coming, or "Copy to my crawls" to get your own copy. The copy is yours to change, and your friends can see it like your other saved crawls.
 
 ## Friends
 
@@ -145,7 +145,7 @@ Get Mesa from the App Store, then open the link again on the same phone and sign
 
 ### What can my friends see?
 
-Your name, username, photo and bio, your profile counts (spots saved, cities, crawls done, friends), plus any crawl or list you set to Friends or Anyone with the link. Nothing else: not which spots you saved, your taste, your allergies or where you are.
+Your name, username, photo and bio, your profile counts (spots saved, cities, crawls done, friends), plus the crawls you've saved and the lists you've made, unless you set one to Private. Nothing else: not which spots you saved, your taste, your allergies or where you are.
 
 ### How do I remove a friend?
 
@@ -167,11 +167,15 @@ A named group of places, like "Date night" or "Birthday dinner options". Make on
 
 ### Can friends add to my list?
 
-Yes. Open the list, tap "Who can edit" and add friends. They can add and remove places; only you can rename, share or delete the list. The list shows who added each place.
+Yes. Open the list, tap "Who can edit" and add friends. They can add and remove places; only you can rename, share or delete the list. Once more than one person has added places, the list shows who added each one.
 
 ### Who can see my list?
 
-Only you and the friends you added, until you share it. Open the list, tap the share button and pick Friends or Anyone with the link.
+Your friends, unless you change it. Open the list, tap the share button and pick Private (only you and the friends who edit it) or Anyone with the link.
+
+### What does liking a crawl or list do?
+
+Tap the heart on a friend's crawl, or "Like" on their list, to let them know you liked it. They see how many likes it has, not who gave them. Tap again to take it back.
 
 ### I opened a shared link and it says it isn't available
 
