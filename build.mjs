@@ -180,6 +180,8 @@ footer a,footer em{color:var(--faint)}
 .handoff{padding-bottom:24px}
 .handoff .ctas{margin-top:8px}
 .shared{max-width:560px;margin:0 auto;text-align:left}
+.invite-code{display:flex;gap:12px;align-items:center;justify-content:center;margin:8px 0 24px;font:700 28px var(--sans);letter-spacing:2px;color:var(--text)}
+.btn-sm{font:600 14px var(--sans);letter-spacing:0;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer}
 .shared ol{list-style:none;margin:0 0 20px;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
 .shared li{margin:0;padding:14px 16px;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline}
 .shared li:last-child{border-bottom:0}
@@ -408,10 +410,21 @@ const handoffPages = {
 // Maps, with Google's attribution. No map, photos or ratings here: Google
 // content may only sit on a Google map, and the app is where that lives.
 // Everything is set with textContent, never innerHTML: titles are typed by users.
+//
+// https://mesamesa.app/s/?i=<code> is an invite link. The app reads the code
+// as the link opens it; here (no app yet) the page shows the code and how to
+// get in. Nothing is fetched: the code itself is the invite.
 const shareScript = `(function(){
-var t=new URLSearchParams(location.search).get('t')||'';
+var q=new URLSearchParams(location.search),t=q.get('t')||'',i=(q.get('i')||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
 var $=function(id){return document.getElementById(id)};
 function fail(){$('loading').hidden=true;$('gone').hidden=false}
+if(!t&&i.length>=6&&i.length<=32){
+var shown=i.length===8?i.slice(0,4)+'-'+i.slice(4):i;
+$('code').textContent=shown;
+$('copy').addEventListener('click',function(){
+if(!navigator.clipboard)return;
+navigator.clipboard.writeText(shown).then(function(){$('copy').textContent='Copied'}).catch(function(){})});
+$('loading').hidden=true;$('invite').hidden=false;document.title='You’re invited · Mesa';return}
 if(!/^[A-Za-z0-9]{10,32}$/.test(t)){fail();return}
 fetch(${JSON.stringify(API)}+'/api/v1/public/share/'+t).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
 if(d.kind==='user'){$('loading').hidden=true;$('profile').hidden=false;return}
@@ -445,7 +458,7 @@ $('loading').hidden=true;$('shared').hidden=false;
 const sharePage = page({
   path: '/s/',
   title: 'Shared on Mesa',
-  description: 'Someone shared a place, a crawl, a list or their profile with you on Mesa.',
+  description: 'Someone shared a place, a crawl, a list, their profile or an invite with you on Mesa.',
   noindex: true,
   body: `
 <section class="hero handoff">
@@ -457,6 +470,12 @@ const sharePage = page({
 <div id="profile" hidden>
 <h1>A profile <em>on Mesa.</em></h1>
 <p class="lede">Profiles open in the app, for people signed in to Mesa. Open this link on the phone that has Mesa, or get the app first.</p>
+<div class="ctas"><a class="btn-lg" href="${APP_STORE}">Get Mesa</a></div>
+</div>
+<div id="invite" hidden>
+<h1>You’re invited <em>to Mesa.</em></h1>
+<p class="lede">Mesa is invite-only for now, and a friend saved you a seat. Get the app, then open this link again on your phone, and you’re in. Or sign up and enter this code:</p>
+<p class="invite-code"><span id="code"></span> <button type="button" id="copy" class="btn-sm">Copy</button></p>
 <div class="ctas"><a class="btn-lg" href="${APP_STORE}">Get Mesa</a></div>
 </div>
 <div id="shared" class="shared" hidden>

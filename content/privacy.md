@@ -1,6 +1,6 @@
 # Mesa Privacy Policy
 
-_Effective date: November 28, 2026_
+_Effective date: November 29, 2026_
 
 Mesa ("we", "us"), based in California, helps you find food and drink spots and plan crawls. This policy explains what we collect, why, who we share it with, how long we keep it, and the choices you have.
 
@@ -21,7 +21,7 @@ The rest of this page is the detail behind each of those.
 |---|---|---|
 | Account details | Email, name, username, bio, home city, profile photo (if you add one) | Sign-in and your profile |
 | Sign-in data | A user ID from Apple or Google if you sign in with them | Sign-in |
-| Invite status | Whether your account is on the waitlist or let in, the invite code you used and when (and the group it was made for, like an event, if any), and the invite codes you can give out | Opening Mesa to a few people at a time |
+| Invite status | Whether your account is on the waitlist or let in, the invite link or code you used, whose it was, and when (and the group it was made for, like an event, if any), and your own invite link and how many people joined with it | Opening Mesa to a few people at a time |
 | Friends | Who your friends are, friend requests you send or get, and people you block | Sharing with friends, and keeping people away from you if you ask |
 | Lists and sharing | Lists you make (name, description, the places on them, who can edit), who each crawl or list is shared with, crawls from other people you save, and "I'm in" on a shared crawl | Lists and sharing |
 | Reports | What you report (a person, a crawl or a list), the reason and anything you add | Reviewing reports and keeping Mesa safe |

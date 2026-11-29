@@ -30,7 +30,7 @@ Yes. Tap the location pill at the top of Explore, then search for a neighborhood
 
 ### How do I change what Mesa suggests?
 
-Tap the round sliders button at the top of Explore or Profile. Set your vibes, budget, cuisines, allergies and diet, and how far you'll walk or drive. You can add your own words too, like "rooftop" or "dim sum". Your picks update right away.
+Tap the round sliders button at the top of Explore, or the Tasting notes card on Profile. Set your vibes, budget, cuisines, allergies and diet, and how far you'll walk or drive. You can add your own words too, like "rooftop" or "dim sum". Your picks update right away.
 
 ### What does the match % mean?
 
@@ -131,11 +131,17 @@ Save it to keep it on your profile, tap "I'm in" to let them know you're coming,
 
 ### How do I add a friend?
 
-On Profile, tap "Find friends" (or your friend count once you have some). Type their username and tap Find to open their page, then "Add friend". You're friends once they accept. If you invite someone to Mesa with one of your invite codes, you're friends as soon as they use it.
+On Profile, tap "Find friends" (or your friend count once you have some). Type their username and tap Find to open their page, then "Add friend". You're friends once they accept. If you invite someone to Mesa with your invite link, you're friends as soon as they join.
 
-### Where are my invite codes?
+### How do I invite someone?
 
-On Profile, tap your friends, then "Your invite codes". They're there while Mesa is invite-only. Each code lets one person in. Tap "Send" to share one.
+On Profile, tap the invite button (the person with a plus) at the top right. You'll see your invite link and a QR code. Send the link, or let them scan the code with their phone's camera. Anyone who joins with it gets into Mesa and becomes your friend, and there's no limit on how many people you can invite.
+
+If your link ends up somewhere you didn't mean it to, email [support@mesamesa.app](mailto:support@mesamesa.app) and we'll turn it off. Anyone who already joined stays in.
+
+### I got an invite link but don't have the app yet
+
+Get Mesa from the App Store, then open the link again on the same phone and sign up. You'll be let in right away. You can also enter the code shown on the invite page when Mesa asks for one.
 
 ### What can my friends see?
 
@@ -175,15 +181,15 @@ The owner made it private or deleted it, or it's shared with friends only and yo
 
 ### Where are my saved spots?
 
-Profile → Spots, grouped by city. The map button shows them all as pins. Tap the heart again on any spot to remove it.
+Profile → Spots, with a chip for each city. The map at the top opens them all as pins. Tap the heart again on any spot to remove it.
 
 ### How do I share my profile?
 
-Profile → Share profile. A friend next to you can scan the code with their phone camera, or tap "Send" or "Copy link" to send it. The link opens your page in Mesa for anyone signed in. They see your name, photo and counts, and can add you as a friend from there.
+On Profile, tap the share button at the top right. A friend next to you can scan the code with their phone camera, or tap "Send" or "Copy link" to send it. The link opens your page in Mesa for anyone signed in. They see your name, photo and counts, and can add you as a friend from there.
 
 ### How do I change my name, username, bio or photo?
 
-Profile → Edit profile. Usernames are 3 to 30 characters: letters, numbers, dots and underscores. A bio can be up to 150 characters over 4 lines.
+On Profile, tap your name. Usernames are 3 to 30 characters: letters, numbers, dots and underscores. A bio can be up to 150 characters over 4 lines.
 
 ### Can I use dark mode?
 
