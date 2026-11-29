@@ -68,7 +68,7 @@ If you add a photo, it's shrunk on your phone and stored with our database provi
 
 Mesa has no public profiles and no public feed. Other people see something of yours only in these cases:
 
-- **Your name, username and photo** are shown to someone who looks up your exact username, to your friends, to people who open a crawl or list you shared or your profile link, and to people on a list you edit together. Your email, home city, taste, allergies, location and which spots you saved are never shown to anyone.
+- **Your name, username and photo** are shown to other people with access to Mesa when they search for people by name or username or see you in "People you may know" (with how many friends you have in common), to your friends, to people who open a crawl or list you shared or your profile link, and to people on a list you edit together. Your email, home city, taste, allergies, location and which spots you saved are never shown to anyone.
 - **Your bio**, if you write one, shows on your page to anyone signed in to Mesa who reaches it.
 - **Your profile counts** (how many spots you've saved, in how many cities, how many crawls you've finished, and how many friends you have) show on your page to anyone signed in to Mesa who reaches it. Only the numbers, never the spots or the friends themselves.
 - **Your profile link** (Profile → Share profile) opens your page in the app for anyone signed in to Mesa. Opened without the app, the web page only says to get Mesa and shows nothing about you.

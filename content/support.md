@@ -131,7 +131,7 @@ Save it to keep it on your profile, tap the heart to like it, tap "I'm in" to le
 
 ### How do I add a friend?
 
-On Profile, tap "Find friends" (or your friend count once you have some). Type their username and tap Find to open their page, then "Add friend". You're friends once they accept. If you invite someone to Mesa with your invite link, you're friends as soon as they join.
+On Profile, tap "Find friends" (or your friend count once you have some). Search for their name or username and tap "Add" next to them, or open their page and tap "Add friend". You're friends once they accept. "People you may know" under the search lists friends of your friends. If you invite someone to Mesa with your invite link, you're friends as soon as they join.
 
 ### How do I invite someone?
 
