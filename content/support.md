@@ -145,7 +145,7 @@ Get Mesa from the App Store, then open the link again on the same phone and sign
 
 ### What can my friends see?
 
-Your name, username, photo and bio, your profile counts (spots saved, cities, crawls done, friends), plus the crawls you've saved and the lists you've made, unless you set one to Private. Nothing else: not which spots you saved, your taste, your allergies or where you are.
+Your name, username, photo and bio, your profile counts (spots saved, cities explored, crawls done, friends), plus the crawls you've saved and the lists you've made, unless you set one to Private. Nothing else: not which spots you saved, your taste, your allergies or where you are.
 
 ### How do I remove a friend?
 
