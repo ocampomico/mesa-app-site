@@ -185,7 +185,7 @@ The owner made it private or deleted it, or it's shared with friends only and yo
 
 ### Where are my saved spots?
 
-Profile → Spots, with a chip for each city. The map at the top opens them all as pins. Tap the heart again on any spot to remove it.
+Profile → Spots, with a chip for each city. The Type menu in front of them narrows it to restaurants, bars, cafes, bakeries or dessert. Use both to see, say, just your bars in Austin. The map at the top opens them all as pins. Tap the heart again on any spot to remove it.
 
 ### How do I share my profile?
 
