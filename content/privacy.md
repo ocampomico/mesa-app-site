@@ -1,6 +1,6 @@
 # Mesa Privacy Policy
 
-_Effective date: November 29, 2026_
+_Effective date: November 30, 2026_
 
 Mesa ("we", "us"), based in California, helps you find food and drink spots and plan crawls. This policy explains what we collect, why, who we share it with, how long we keep it, and the choices you have.
 
@@ -70,7 +70,9 @@ Mesa has no public profiles and no public feed. Other people see something of yo
 
 - **Your name, username and photo** are shown to other people with access to Mesa when they search for people by name or username or see you in "People you may know" (with how many friends you have in common), to your friends, to people who open a crawl or list you shared or your profile link, and to people on a list you edit together. Your email, home city, taste, allergies, location and which spots you saved are never shown to anyone.
 - **Your bio**, if you write one, shows on your page to anyone signed in to Mesa who reaches it.
-- **Your profile counts** (how many spots you've saved, in how many cities, how many crawls you've finished, and how many friends you have) show on your page to anyone signed in to Mesa who reaches it. Only the numbers, never the spots or the friends themselves.
+- **Your profile counts** (how many spots you've saved, in how many cities, how many crawls you've finished, and how many friends you have) show on your page to anyone signed in to Mesa who reaches it. Only the numbers, never the spots.
+- **Your milestones** show on your page to anyone signed in to Mesa who reaches it, with their rank: every one you've earned. Milestones are worked out from your counts, how many crawls you've made, the kinds of crawls you've finished, your lists, and how many likes your crawls and lists got. You can pick none.
+- **Your friends list** shows on your page to your friends, so they can add people they know. Someone who isn't your friend sees only the people who are friends with both of you.
 - **Your profile link** (Profile → Share profile) opens your page in the app for anyone signed in to Mesa. Opened without the app, the web page only says to get Mesa and shows nothing about you.
 - **Friends** are people whose request you accepted or who accepted yours, and people who joined with one of your invite codes (or whose code you used). Either of you can end it at any time.
 - **Your friends see the crawls you save and the lists you make.** A crawl Mesa plans stays private until you save it. You can make any crawl or list private, or keep it for friends. "Anyone with the link" also lets anyone you send the link to see it, including on a web page at mesamesa.app that shows the title, your name, and the names and addresses of the places. That page has no account behind it, so treat the link like the thing itself: anyone it's forwarded to can open it.

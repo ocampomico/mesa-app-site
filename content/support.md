@@ -30,7 +30,7 @@ Yes. Tap the location pill at the top of Explore, then search for a neighborhood
 
 ### How do I change what Mesa suggests?
 
-Tap the round palette button at the top of Explore, or the Tasting notes card on Profile. Set your vibes, budget, cuisines, allergies and diet, and how far you'll walk or drive. You can add your own words too, like "rooftop" or "dim sum". Your picks update right away.
+Tap the round palette button at the top of Explore, or Tasting notes in Settings (the gear at the top right of Profile). Set your vibes, budget, cuisines, allergies and diet, and how far you'll walk or drive. You can add your own words too, like "rooftop" or "dim sum". Your picks update right away.
 
 ### What does the match % mean?
 
@@ -131,11 +131,11 @@ Save it to keep it on your profile, tap the heart to like it, tap "I'm in" to le
 
 ### How do I add a friend?
 
-On Profile, tap "Find friends" (or your friend count once you have some). Search for their name or username and tap "Add" next to them, or open their page and tap "Add friend". You're friends once they accept. "People you may know" under the search lists friends of your friends. If you invite someone to Mesa with your invite link, you're friends as soon as they join.
+On Profile, tap "Find friends" (or your friend count once you have some). Search for their name or username and tap "Add" next to them, or open their page and tap "Add friend". You're friends once they accept. "People you may know" under the search lists friends of your friends. You can also open a friend's page, tap their friend count and add people from their list. If you invite someone to Mesa with your invite link, you're friends as soon as they join.
 
 ### How do I invite someone?
 
-On Profile, tap the invite button (the person with a plus) at the top right. You'll see your invite link and a QR code. Send the link, or let them scan the code with their phone's camera. Anyone who joins with it gets into Mesa and becomes your friend, and there's no limit on how many people you can invite.
+On Profile, tap Invite friends, just above the tabs. You'll see your invite link and a QR code. Send the link, or let them scan the code with their phone's camera. Anyone who joins with it gets into Mesa and becomes your friend, and there's no limit on how many people you can invite.
 
 If your link ends up somewhere you didn't mean it to, email [support@mesamesa.app](mailto:support@mesamesa.app) and we'll turn it off. Anyone who already joined stays in.
 
@@ -145,19 +145,19 @@ Get Mesa from the App Store, then open the link again on the same phone and sign
 
 ### What can my friends see?
 
-Your name, username, photo and bio, your profile counts (spots saved, cities explored, crawls done, friends), plus the crawls you've saved and the lists you've made, unless you set one to Private. Nothing else: not which spots you saved, your taste, your allergies or where you are.
+Your name, username, photo and bio, your milestones, your profile counts (spots saved, cities explored, crawls done, friends), your friends list, plus the crawls you've saved and the lists you've made, unless you set one to Private. Nothing else: not which spots you saved, your taste, your allergies or where you are. People who aren't your friends see your counts and milestones, and which of their own friends are also your friends.
 
 ### How do I remove a friend?
 
-On Profile, tap your friends, then their name, then "Remove friend". They aren't told.
+On Profile, tap your friends, then their name, then the ••• button at the top and "Remove friend". They aren't told.
 
 ### How do I block someone?
 
-Open their page (tap their name anywhere you see it) and tap "Block". They can't find you, send you requests or see anything you share, and you won't see theirs. They aren't told. To undo it: Settings → Blocked people.
+Open their page (tap their name anywhere you see it), tap the ••• button at the top and pick "Block". They can't find you, send you requests or see anything you share, and you won't see theirs. They aren't told. To undo it: Settings → Blocked people.
 
 ### How do I report someone or something?
 
-Tap "Report" on the person's page, or on the crawl or list. Pick a reason and add anything we should know. We look at every report within 24 hours, and the other person isn't told it was you. You can also email [support@mesamesa.app](mailto:support@mesamesa.app).
+On the person's page, tap the ••• button at the top and pick "Report". For a crawl or list, tap "Report" on it. Pick a reason and add anything we should know. We look at every report within 24 hours, and the other person isn't told it was you. You can also email [support@mesamesa.app](mailto:support@mesamesa.app).
 
 ## Lists
 
@@ -185,11 +185,15 @@ The owner made it private or deleted it, or it's shared with friends only and yo
 
 ### Where are my saved spots?
 
-Profile → Spots, with a chip for each city. The Type menu in front of them narrows it to restaurants, bars, cafes, bakeries or dessert. Use both to see, say, just your bars in Austin. The map at the top opens them all as pins. Tap the heart again on any spot to remove it.
+Profile → Saved, with a chip for each city. The Type menu in front of them narrows it to restaurants, bars, cafes, bakeries or dessert. Use both to see, say, just your bars in Austin. The map at the top opens them all as pins. Tap the heart again on any spot to remove it.
+
+### How do milestones work?
+
+Each milestone ranks up as you use Mesa, the way a restaurant gets to know you: Walk-in, Regular, Local, Insider, Chef's Table, then Legend. Your first of anything makes you a Walk-in and 10 makes you a Regular. Crawl Architect counts the crawls you've made (25 is Local, 50 is Insider), and there are milestones for crawls you've finished, spots saved, cities, lists, likes, and each kind of crawl, like coffee or tacos. On Profile, open the Milestones tab to see them all, and tap one to see every rank and how far you are from the next. Your friends see the ones you've earned in the Milestones tab on your page.
 
 ### How do I share my profile?
 
-On Profile, tap the share button at the top right. A friend next to you can scan the code with their phone camera, or tap "Send" or "Copy link" to send it. The link opens your page in Mesa for anyone signed in. They see your name, photo and counts, and can add you as a friend from there.
+On Profile, tap the gear at the top right, then Share profile. A friend next to you can scan the code with their phone camera, or tap "Send" or "Copy link" to send it. The link opens your page in Mesa for anyone signed in. They see your name, photo and counts, and can add you as a friend from there.
 
 ### How do I change my name, username, bio or photo?
 
