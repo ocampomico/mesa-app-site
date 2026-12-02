@@ -85,6 +85,10 @@ No. Mesa steers suggestions away from obvious conflicts, but it can't guarantee 
 
 A deck of good spots that are open right now, for when you can't decide. Tap **Wildcard** in the bottom bar, pick what you're in the mood for, then swipe right to save a spot or left to pass. Tap a card for the full story.
 
+### Can I use Wildcard for later?
+
+Yes. Above the moods, next to the location, tap the "Now" pill. Pick a day in the next 30 days on the calendar and tap a time, and the deck comes from places that will be open then.
+
 ### I swiped the wrong way
 
 Tap the undo button under the deck to bring back the last card. Spots you pass on stay out of the way for a while; they aren't gone for good.
@@ -93,11 +97,15 @@ Tap the undo button under the deck to bring back the last card. Spots you pass o
 
 ### How do I plan a crawl?
 
-Open the Crawl tab. Pick a theme, add a vibe or two if you like, choose walking or driving, how far and how many stops (two to four), then tap "Plan my crawl". Use "Anything else?" for requests like "end with dessert".
+Open the Crawl tab. Pick a theme, add a vibe or two if you like, choose walking or driving, how far and how many stops (two to eight), then tap "Plan my crawl". Use "Anything else?" for requests like "end with dessert".
 
 ### Can I pick the stops myself?
 
 Yes. On the Crawl tab, tap "Make your own". Give it a title, add 2 to 8 places from search or your saved spots, and put them in the order you want. You can also add a place from its page with the crawl button at the top. Mesa works out the walking or driving time between stops and tells you if a place will be closed when you'd get there. "Best order" finds the shortest route.
+
+### Can I plan a crawl for another day?
+
+Yes, up to 30 days ahead. In "Leaving now from …", tap "now", pick a day on the calendar and tap the time you'll head out. Mesa picks places that will be open then and shows when you'd get to each stop. It works the same when you make your own.
 
 ### Can I get directions for the whole crawl?
 
@@ -105,7 +113,7 @@ Open the crawl and tap "Open route in Maps", then pick Apple Maps or Google Maps
 
 ### Can I start a crawl somewhere other than where I am?
 
-Yes. Tap "Change" next to "Starting from" and pick another neighborhood or address. It works the same for crawls Mesa plans, crawls you make yourself, and Wildcard ("Looking near"). Explore keeps using your own location.
+Yes. In "Leaving now from …", tap the place and pick another neighborhood or address. It works the same for crawls Mesa plans and crawls you make yourself. In Wildcard, tap the location pill above the moods. Explore keeps using your own location.
 
 ### Can I change a crawl after it's saved?
 
