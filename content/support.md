@@ -26,6 +26,10 @@ Mesa asks for location only while you use the app. If you said no, open your pho
 
 Yes. Tap the location pill at the top of Explore, then search for a neighborhood or city or pick one from the list. Tap "Use my current location" to come back.
 
+### What's the swipe the first time I open Mesa?
+
+Ten well-rated spots near you. Swipe right on the ones you'd go to and they're saved, so your first list is already picked with them in mind. Swipe left to pass, or tap Skip. It only shows once. If a friend invited you, Explore also starts with a couple of the crawls and lists they share, until you've saved a few spots of your own.
+
 ## Your picks
 
 ### How do I change what Mesa suggests?
@@ -42,6 +46,18 @@ It's how well a spot fits what you told Mesa: your vibes, budget, cravings and h
 - **Buzzworthy**: featured by food writers. The place page links to the coverage under "As seen in".
 - **Local Favorite**: rated 4.5 stars or higher by 500 or more reviewers.
 - **Hidden Gem**: rated 4.6 stars or higher, with fewer than 150 reviews so far.
+
+### What's "Just added near you"?
+
+Spots near you that Mesa found this week and that don't have many reviews yet. Often that means they just opened, but not always. It only shows when there are some.
+
+### Why did Mesa mention a spot I saved?
+
+When you open the app near a spot you saved that's open right now and a short walk away, Explore says so at the top. It uses your phone's location only while you're in the app, at most once a day, and never the same spot twice in a week. Tap × to hide it.
+
+### How do notifications work?
+
+Nothing arrives until you allow notifications for Mesa. The app asks only when you tap Allow notifications in Profile → Settings → Notifications, or the one-line offer on Friends or your saved spots. Once allowed, each kind has its own switch, all on to start: likes and reactions (someone likes your crawl or list), friend requests (new ones, and when someone accepts yours), shared lists and crawls (a friend shares a crawl, or a list you're on gets a new spot), and weekend suggestions, which come on Thursdays with three of your saved spots and a crawl idea. Turn any of them off there, or all of them at once with the switch at the top. Tapping a notification opens the crawl, list, person or plan it's about. If you said no to the permission, turn it on in your phone's Settings → Mesa → Notifications.
 
 ### How does search work?
 
@@ -195,9 +211,13 @@ The owner made it private or deleted it, or it's shared with friends only and yo
 
 Profile → Saved, with a chip for each city. The Type menu in front of them narrows it to restaurants, bars, cafes, bakeries or dessert. Use both to see, say, just your bars in Austin. The map at the top opens them all as pins. Tap the heart again on any spot to remove it.
 
+### How do I mark a place I've visited?
+
+Open the place and tap "+ Visited" next to its details, or tap the check next to the heart on any spot in Explore or your saved spots. Then pick how your visit was if you like: Loved it, It was fine or Not for me. Tap it again to change it or to mark it as not visited. Only you see any of it. Loved it nudges your picks toward places like it, and Not for me keeps that place out of the way. On Profile → Saved, the "Visited" chip shows just the saved spots you've visited.
+
 ### How do milestones work?
 
-Each milestone ranks up as you use Mesa, the way a restaurant gets to know you: Walk-in, Regular, Local, Insider, Chef's Table, then Legend. Your first of anything makes you a Walk-in and 10 makes you a Regular. Crawl Architect counts the crawls you've made (25 is Local, 50 is Insider), and there are milestones for crawls you've finished, spots saved, cities, lists, likes, and each kind of crawl, like coffee or tacos. On Profile, open the Milestones tab to see them all, and tap one to see every rank and how far you are from the next. Your friends see the ones you've earned in the Milestones tab on your page.
+Each milestone ranks up as you use Mesa, the way a restaurant gets to know you: Walk-in, Regular, Local, Insider, Chef's Table, then Legend. Your first of anything makes you a Walk-in and 10 makes you a Regular. Crawl Architect counts the crawls you've made (25 is Local, 50 is Insider), and there are milestones for crawls you've finished, spots saved, cities, lists, likes, and each kind of crawl, like coffee or tacos. Familiar Face counts the spots you've marked "Been here", and Block by Block the most of them in one neighborhood (3 makes you a Walk-in, 5 a Regular). Those two are only shown to you. On Profile, open the Milestones tab to see them all, and tap one to see every rank and how far you are from the next. Your friends see the others you've earned in the Milestones tab on your page.
 
 ### How do I share my profile?
 
@@ -209,10 +229,10 @@ On Profile, tap your name. Usernames are 3 to 30 characters: letters, numbers, d
 
 ### Can I use dark mode?
 
-Yes. Profile → Settings → Appearance. "System" follows your phone.
+Yes. Profile → Settings → Appearance: Light, Dark, or "System settings" to follow your phone.
 
 ## Delete your account
 
-In the app: Profile → Settings → Delete account. This permanently deletes your profile, photo, preferences, saved spots, crawls, lists, friends and stats, and links to anything you shared stop working. It can't be undone.
+In the app: Profile → Settings → Delete account. This permanently deletes your profile, photo, preferences, saved spots, places you've been, crawls, lists, friends and stats, and links to anything you shared stop working. It can't be undone.
 
 Can't get into the app? Email [support@mesamesa.app](mailto:support@mesamesa.app) from the address you signed up with and ask us to delete your account. We'll confirm when it's done.

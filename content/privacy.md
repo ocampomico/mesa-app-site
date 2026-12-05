@@ -1,6 +1,6 @@
 # Mesa Privacy Policy
 
-_Effective date: November 30, 2026_
+_Effective date: December 5, 2026_
 
 Mesa ("we", "us"), based in California, helps you find food and drink spots and plan crawls. This policy explains what we collect, why, who we share it with, how long we keep it, and the choices you have.
 
@@ -29,22 +29,25 @@ The rest of this page is the detail behind each of those.
 | Taste preferences | Vibes, budget, cuisines, walk/drive limits, plus anything you type in your own words | Personalizing results |
 | Allergies & diet (optional) | Allergies you pick or type (e.g. shellfish, mushrooms) and diets (vegetarian, vegan, halal, kosher) | Steering suggestions and dishes away from things you can't eat |
 | Activity | Spots and crawls you save, crawls you complete, distance walked on crawls | Your profile, stats and better picks |
+| Places you've been (optional) | Spots you mark "Been here", when you marked them, how it was if you say (loved it, fine, not for me), and a note of what you had if you write one | Better picks and your own milestones. Only you see them |
 | Browsing signals | Which spots you open and which you swipe away in Wildcard (how often and when last, not where you were) | Better picks; kept 90 days |
 | Searches and crawl requests | What you type into search or "Anything else?" | Answering the request |
 | Crawls you make | The title, description, notes, stops, start point and leaving time of a crawl you build yourself | Your crawls, and sharing them if you choose to |
 | Crash reports | When the app crashes or hits an error: what went wrong, where in the app's code, the app and iOS version and the phone model. Not linked to your account, and without your name, email, location or what you searched for | Finding and fixing bugs; kept up to 90 days |
+| Notifications (optional) | Which kinds of notification you have on, and a push token for your phone (an address Apple or Google gives the app so notifications can reach it) | Sending only the notifications you asked for |
 | Usage counts | How many requests your account made each day, and how many AI and Google Maps lookups they needed, by type (counts, not what you searched for or looked at) | Knowing how many people use Mesa and what it costs to run; kept 90 days |
 
 We do **not** collect contacts, payment information or advertising identifiers, and we collect no health information other than the allergies and diet you choose to add. We do not track you across other apps or websites, show ads, or sell your data.
 
 ## What Mesa asks your phone for
 
-Mesa asks for two permissions, and works without either.
+Mesa asks for three permissions, and works without any of them.
 
 - **Location, while using the app.** Used to find spots near you and to fill in your home city if you tap "Use my current location". Say no and you can pick a city by hand.
 - **Photo library.** Used only when you choose a profile picture. Mesa sees the one photo you pick, not your library. It never asks for the camera.
+- **Notifications.** Your phone asks only when you tap Allow notifications, in Profile → Settings → Notifications or from the one-line offer on Friends or your saved spots; nothing is sent to a phone that hasn't allowed them. Each kind has its own switch, all on to start, and you can turn any or all of them off: likes on your crawls and lists, friend requests and accepted requests, a friend sharing a crawl or a list you're on getting a new spot, and a weekend plan on Thursdays made from your own saved spots.
 
-Mesa doesn't ask for contacts, the microphone, Bluetooth, notifications or tracking permission.
+Mesa doesn't ask for contacts, the microphone, Bluetooth or tracking permission.
 
 ## How location is used
 
@@ -71,7 +74,7 @@ Mesa has no public profiles and no public feed. Other people see something of yo
 - **Your name, username and photo** are shown to other people with access to Mesa when they search for people by name or username or see you in "People you may know" (with how many friends you have in common), to your friends, to people who open a crawl or list you shared or your profile link, and to people on a list you edit together. Your email, home city, taste, allergies, location and which spots you saved are never shown to anyone.
 - **Your bio**, if you write one, shows on your page to anyone signed in to Mesa who reaches it.
 - **Your profile counts** (how many spots you've saved, in how many cities, how many crawls you've finished, and how many friends you have) show on your page to anyone signed in to Mesa who reaches it. Only the numbers, never the spots.
-- **Your milestones** show on your page to anyone signed in to Mesa who reaches it, with their rank: every one you've earned. Milestones are worked out from your counts, how many crawls you've made, the kinds of crawls you've finished, your lists, and how many likes your crawls and lists got. You can pick none.
+- **Your milestones** show on your page to anyone signed in to Mesa who reaches it, with their rank: every one you've earned. Milestones are worked out from your counts, how many crawls you've made, the kinds of crawls you've finished, your lists, and how many likes your crawls and lists got. You can pick none. The milestones for places you've been (Familiar Face, Block by Block) are only shown to you.
 - **Your friends list** shows on your page to your friends, so they can add people they know. Someone who isn't your friend sees only the people who are friends with both of you.
 - **Your profile link** (Profile → Share profile) opens your page in the app for anyone signed in to Mesa. Opened without the app, the web page only says to get Mesa and shows nothing about you.
 - **Friends** are people whose request you accepted or who accepted yours, and people who joined with one of your invite codes (or whose code you used). Either of you can end it at any time.
@@ -100,7 +103,7 @@ With AI picks **on**, we send Anthropic:
 - the mood you pick, the part of the day and the day of the week;
 - the nearby places being ranked, with the walking and driving time to each.
 
-We **never** send your name, email, username, bio, photo, GPS coordinates, which spots you opened or swiped away, or anything about your friends, lists or what you share.
+We **never** send your name, email, username, bio, photo, GPS coordinates, which spots you opened, swiped away or marked "Been here" (or the notes you leave on them), or anything about your friends, lists or what you share.
 
 With AI picks **off**, Mesa ranks with its own scoring and sends none of the above to Anthropic. The app keeps working; picks are just less tailored.
 
@@ -112,7 +115,7 @@ Separately from AI picks, Mesa uses Anthropic and Google Gemini to summarize a p
 
 ## What stays on your phone
 
-Your recent searches, the last city you picked by hand, your light or dark mode setting and your AI picks choice are stored on your device, not in your account. Deleting the app removes them.
+Your recent searches, the last city you picked by hand, your light or dark mode setting, your AI picks choice the last Explore list (so the app opens on it next time; removed when you sign out, and not used after a day) and which saved spots Mesa last reminded you about (so it doesn't repeat itself) are stored on your device, not in your account. Deleting the app removes them.
 
 ## This website
 
@@ -124,6 +127,7 @@ We share data only with service providers that run Mesa for us:
 
 - **Supabase** stores your account, profile, photo, preferences, saved items, friends, lists and reports.
 - **Amazon Web Services** hosts our server.
+- **Expo** (the service behind the app's notifications) receives your phone's push token and the text of each notification you have on, and passes it to Apple or Google to deliver. Notifications say only things like "Ana planned a crawl" or the names of your saved spots.
 - **Google Maps Platform (Places API)**: we send search areas and search terms to find places, and what you type into the location picker to suggest cities. Place details, photos and reviews come from Google.
 - **Google Maps (in the app)**: the maps for crawl routes and saved spots are drawn by Google's map software on your phone, which talks to Google directly under [Google's privacy policy](https://policies.google.com/privacy).
 - **Anthropic (Claude AI)**, for AI picks, only if you turn them on. See [AI picks](#ai-picks) for exactly what is sent.
@@ -153,6 +157,8 @@ Data travels between the app, our server and these providers over encrypted (HTT
 | Reports you file | Until we've reviewed them, then up to a year. They are kept without your name if you delete your account |
 | Crawls you plan but don't save or finish | 7 days |
 | Browsing signals (spots opened or swiped away) | 90 days |
+| Places you've marked "Been here" | Until you take the mark back or delete your account |
+| Push token and notification settings | Until you sign out on that phone, turn notifications off for Mesa in your phone's settings, or delete your account |
 | Daily usage counts per account | 90 days |
 | Crash reports (Sentry) | Up to 90 days |
 | Server logs (no request contents) | Up to 3 days |
@@ -161,7 +167,7 @@ Data travels between the app, our server and these providers over encrypted (HTT
 
 ## Your choices
 
-- **Delete your account** in the app: Profile → Settings → Delete account. This permanently deletes your profile, photo, preferences, saved spots, crawls, lists, friends, stats and browsing signals. Links to things you shared stop working, and your unused invite codes are turned off. If you can't get into the app, see [how to delete your account](/support/#delete-your-account).
+- **Delete your account** in the app: Profile → Settings → Delete account. This permanently deletes your profile, photo, preferences, saved spots, places you've been, crawls, lists, friends, stats, browsing signals, and your notification settings and push tokens. Links to things you shared stop working, and your unused invite codes are turned off. If you can't get into the app, see [how to delete your account](/support/#delete-your-account).
 - **Change or remove** your profile details and photo in Profile → Edit profile.
 - **Change your taste**, including allergies and diet, anytime. "Clear all" wipes it.
 - **AI picks**: turn it on or off in Settings.
