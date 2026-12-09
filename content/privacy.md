@@ -45,7 +45,7 @@ Mesa asks for three permissions, and works without any of them.
 
 - **Location, while using the app.** Used to find spots near you and to fill in your home city if you tap "Use my current location". Say no and you can pick a city by hand.
 - **Photo library.** Used only when you choose a profile picture. Mesa sees the one photo you pick, not your library. It never asks for the camera.
-- **Notifications.** Mesa asks your phone for permission once, after you sign in and finish setting up; nothing is sent to a phone that hasn't allowed them. You can also allow them later in Profile → Settings → Notifications. Each kind has its own switch, all on to start, and you can turn any or all of them off: likes on your crawls and lists, friend requests and accepted requests, a friend sharing a crawl or a list you're on getting a new spot, and a weekend plan on Thursdays made from your own saved spots.
+- **Notifications.** Mesa asks your phone for permission once, right after you sign in; nothing is sent to a phone that hasn't allowed them. You can also allow them later in Profile → Settings → Notifications. Each kind has its own switch, all on to start, and you can turn any or all of them off: likes on your crawls and lists, friend requests and accepted requests, a friend sharing a crawl or a list you're on getting a new spot, and a weekend plan on Thursdays made from your own saved spots.
 
 Mesa doesn't ask for contacts, the microphone, Bluetooth or tracking permission.
 
