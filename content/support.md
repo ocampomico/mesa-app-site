@@ -57,7 +57,7 @@ When you open the app near a spot you saved that's open right now and a short wa
 
 ### How do notifications work?
 
-Nothing arrives until you allow notifications for Mesa. The app asks once, right after you sign in. Once allowed, each kind has its own switch, all on to start: likes and reactions (someone likes your crawl or list), friend requests (new ones, and when someone accepts yours), shared lists and crawls (a friend shares a crawl, or a list you're on gets a new spot), and weekend suggestions, which come on Thursdays with three of your saved spots and a crawl idea. Turn any of them off there, or all of them at once with the switch at the top. Tapping a notification opens the crawl, list, person or plan it's about. If you said no to the permission, turn it on in your phone's Settings → Mesa → Notifications.
+Nothing arrives until you allow notifications for Mesa. The app asks once, right after you sign in. Once allowed, each kind has its own switch, all on to start: likes and reactions (someone likes your crawl or list), friend requests (new ones, and when someone accepts yours), shared lists and crawls (a friend shares a crawl, or a list you're on gets a new spot), weekend suggestions, which come on Thursdays with three of your saved spots and a crawl idea, and a monthly recap on the 1st with what you saved, where you went and the crawls you finished (only if something happened that month). You can also open your recap anytime from Profile → Milestones. Turn any of them off there, or all of them at once with the switch at the top. Tapping a notification opens the crawl, list, person, plan or recap it's about. If you said no to the permission, turn it on in your phone's Settings → Mesa → Notifications.
 
 ### How does search work?
 

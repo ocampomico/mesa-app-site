@@ -1,6 +1,6 @@
 # Mesa Privacy Policy
 
-_Effective date: December 5, 2026_
+_Effective date: December 9, 2026_
 
 Mesa ("we", "us"), based in California, helps you find food and drink spots and plan crawls. This policy explains what we collect, why, who we share it with, how long we keep it, and the choices you have.
 
@@ -45,7 +45,7 @@ Mesa asks for three permissions, and works without any of them.
 
 - **Location, while using the app.** Used to find spots near you and to fill in your home city if you tap "Use my current location". Say no and you can pick a city by hand.
 - **Photo library.** Used only when you choose a profile picture. Mesa sees the one photo you pick, not your library. It never asks for the camera.
-- **Notifications.** Mesa asks your phone for permission once, right after you sign in; nothing is sent to a phone that hasn't allowed them. You can also allow them later in Profile → Settings → Notifications. Each kind has its own switch, all on to start, and you can turn any or all of them off: likes on your crawls and lists, friend requests and accepted requests, a friend sharing a crawl or a list you're on getting a new spot, and a weekend plan on Thursdays made from your own saved spots.
+- **Notifications.** Mesa asks your phone for permission once, right after you sign in; nothing is sent to a phone that hasn't allowed them. You can also allow them later in Profile → Settings → Notifications. Each kind has its own switch, all on to start, and you can turn any or all of them off: likes on your crawls and lists, friend requests and accepted requests, a friend sharing a crawl or a list you're on getting a new spot, a weekend plan on Thursdays made from your own saved spots, and a monthly recap on the 1st that counts what you saved, the places you marked as visited and the crawls you finished that month. The recap is built from your own activity only and is never sent to an AI provider.
 
 Mesa doesn't ask for contacts, the microphone, Bluetooth or tracking permission.
 
