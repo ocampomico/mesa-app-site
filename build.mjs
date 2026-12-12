@@ -93,9 +93,9 @@ const placeholders = (src) => [...src.matchAll(/\[([^\]]+)\](?!\()/g)].map((m) =
 // Same look as the app: Inter Tight in four weights, a neutral base, and
 // Ember as the one color. Keep the two in step.
 const css = `
-:root{--bg:#FAFAFA;--surface:#FFFFFF;--soft:#F3F3F3;--text:#111111;--muted:rgba(17,17,17,.74);--faint:rgba(17,17,17,.6);--line:rgba(17,17,17,.08);--ember:#B84C24;--ember-hover:#9C3F1C;--on-ember:#FFFFFF;--accent:#B84C24;--shadow:0 18px 40px -22px rgba(17,17,17,.3);color-scheme:light;--sans:"Inter Tight",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111111;--surface:#1B1B1B;--soft:rgba(250,250,250,.08);--text:#FAFAFA;--muted:rgba(250,250,250,.7);--faint:rgba(250,250,250,.55);--line:rgba(250,250,250,.1);--on-ember:#FAFAFA;--accent:#F0A98A;--shadow:none;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#111111;--surface:#1B1B1B;--soft:rgba(250,250,250,.08);--text:#FAFAFA;--muted:rgba(250,250,250,.7);--faint:rgba(250,250,250,.55);--line:rgba(250,250,250,.1);--on-ember:#FAFAFA;--accent:#F0A98A;--shadow:none;color-scheme:dark}
+:root{--bg:#FAFAFA;--surface:#FFFFFF;--soft:#F3F3F3;--text:#111111;--muted:rgba(17,17,17,.74);--faint:rgba(17,17,17,.6);--line:rgba(17,17,17,.08);--control:rgba(17,17,17,.16);--ember:#B84C24;--ember-hover:#9C3F1C;--on-ember:#FFFFFF;--accent:#B84C24;--shadow:0 18px 40px -22px rgba(17,17,17,.3);color-scheme:light;--sans:"Inter Tight",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111111;--surface:#1B1B1B;--soft:rgba(250,250,250,.08);--text:#FAFAFA;--muted:rgba(250,250,250,.7);--faint:rgba(250,250,250,.55);--line:rgba(250,250,250,.1);--control:rgba(250,250,250,.2);--on-ember:#FAFAFA;--accent:#F0A98A;--shadow:none;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#111111;--surface:#1B1B1B;--soft:rgba(250,250,250,.08);--text:#FAFAFA;--muted:rgba(250,250,250,.7);--faint:rgba(250,250,250,.55);--line:rgba(250,250,250,.1);--control:rgba(250,250,250,.2);--on-ember:#FAFAFA;--accent:#F0A98A;--shadow:none;color-scheme:dark}
 :root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -106,7 +106,7 @@ em{font-style:normal;color:var(--accent)}
 .docs{display:grid;gap:8px 72px;grid-template-columns:minmax(0,1fr)}
 .doc{max-width:760px;min-width:0}
 .toc{font:400 14px/1.4 var(--sans);border-bottom:1px solid var(--line);padding:4px 0 18px;margin-bottom:8px}
-.toc p{font:600 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin:0 0 12px}
+.toc p{font:500 14px/1 var(--sans);color:var(--faint);margin:0 0 12px}
 .toc ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .toc li{margin:0}
 .toc a{display:block;color:var(--muted);text-decoration:none;padding:7px 12px;border-radius:999px;background:var(--soft)}
@@ -115,7 +115,7 @@ em{font-style:normal;color:var(--accent)}
 .toc .alt a{display:inline;padding:0;background:none;color:var(--accent)}
 @media(min-width:1000px){.docs{grid-template-columns:240px minmax(0,1fr)}.toc{position:sticky;top:24px;align-self:start;max-height:calc(100vh - 48px);overflow-y:auto;border:0;padding:30px 0 0;margin:0}.toc ol{display:block;border-left:1px solid var(--line)}.toc a{background:none;border-radius:0;padding:6px 0 6px 16px;margin-left:-1px;border-left:2px solid transparent}.toc a[aria-current]{border-left-color:var(--accent)}}
 header.site{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
-.brand{display:flex;align-items:center;gap:8px;color:var(--accent);text-decoration:none;font:800 22px/1 var(--sans);letter-spacing:.14em}
+.brand{display:flex;align-items:center;gap:8px;color:var(--accent);text-decoration:none;font:700 22px/1 var(--sans);letter-spacing:.14em}
 .brand img{width:34px;height:34px}
 nav{display:flex;align-items:center;gap:22px;font:400 15px/1 var(--sans)}
 nav a{color:var(--muted);text-decoration:none}
@@ -128,12 +128,12 @@ button.theme .sun{display:none}
 :root[data-theme=dark] button.theme .sun{display:block}
 :root[data-theme=dark] button.theme .moon{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) button.theme .sun{display:block}:root:not([data-theme=light]) button.theme .moon{display:none}}
-nav a.btn{color:var(--on-ember);background:var(--ember);padding:10px 16px;border-radius:999px;font-weight:600}
+nav a.btn{color:var(--on-ember);background:var(--ember);padding:10px 16px;border-radius:999px;font-weight:500}
 nav a.btn:hover{background:var(--ember-hover);color:var(--on-ember)}
 @media(max-width:620px){header.site{flex-wrap:wrap;gap:14px 12px}nav{gap:10px 18px;flex-wrap:wrap}nav a.btn{padding:9px 14px}}
 main{padding:24px 0 72px}
-h1,h2,h3{font-family:var(--sans);font-weight:700;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:clamp(30px,5vw,40px);font-weight:800;line-height:1.1;letter-spacing:-.03em;margin:8px 0 18px}
+h1,h2,h3{font-family:var(--sans);font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,40px);font-weight:700;line-height:1.1;letter-spacing:-.03em;margin:8px 0 18px}
 h2{font-size:22px;line-height:1.25;margin:44px 0 10px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:16px}
 .doc h2:first-of-type{border-top:0;padding-top:0}
 h3{font-size:17px;line-height:1.3;margin:26px 0 4px}
@@ -147,14 +147,14 @@ table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px;line-he
 th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
 th{font:600 13px var(--sans);color:var(--faint)}
 tr:last-child td{border-bottom:0}
-.eyebrow{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.eyebrow{display:inline-block;font:500 14px/1 var(--sans);color:var(--faint);margin-bottom:12px}
 .hero{text-align:center;padding:40px 0 8px}
-.hero h1{font-size:clamp(38px,7.5vw,68px);line-height:1.04;letter-spacing:-.035em;margin:8px auto 20px;max-width:12em}
+.hero h1{font-size:clamp(36px,7vw,62px);font-weight:700;line-height:1.05;letter-spacing:-.035em;margin:8px auto 20px;max-width:12em}
 .lede{font-size:clamp(17px,2.2vw,20px);line-height:1.5;color:var(--muted);max-width:30em;margin:0 auto 28px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
-.btn-lg{display:inline-block;padding:14px 24px;border-radius:999px;background:var(--ember);color:var(--on-ember);text-decoration:none;font:600 15px/1 var(--sans)}
+.btn-lg{display:inline-block;padding:14px 24px;border-radius:999px;background:var(--ember);color:var(--on-ember);text-decoration:none;font:500 15px/1 var(--sans)}
 .btn-lg:hover{background:var(--ember-hover)}
-.soon{display:inline-block;text-decoration:none;padding:13px 22px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font:600 15px/1 var(--sans);color:var(--text)}
+.soon{display:inline-block;text-decoration:none;padding:13px 22px;border-radius:999px;border:1px solid var(--control);background:var(--surface);font:500 15px/1 var(--sans);color:var(--text)}
 .shots{display:flex;gap:22px;overflow-x:auto;padding:48px 24px 44px;margin:0 -24px -20px;scroll-snap-type:x proximity;justify-content:safe center}
 .phone{flex:0 0 auto;width:220px;aspect-ratio:9/19;border-radius:30px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;position:relative;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:400 13px/1.35 var(--sans);color:var(--muted)}
 .phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -173,7 +173,7 @@ tr:last-child td{border-bottom:0}
 .value p{margin:0;color:var(--muted)}
 @media(min-width:900px){.values{grid-template-columns:repeat(3,1fr);gap:20px}}
 .closing{text-align:center;padding:88px 0 8px}
-.closing h2{border:0;margin:0 auto 16px;padding:0;font-size:clamp(30px,5vw,44px);font-weight:800;line-height:1.08;letter-spacing:-.03em;max-width:12em}
+.closing h2{border:0;margin:0 auto 16px;padding:0;font-size:clamp(30px,5vw,44px);font-weight:700;line-height:1.08;letter-spacing:-.03em;max-width:12em}
 footer{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--faint);font:400 14px var(--sans);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 footer a,footer em{color:var(--faint)}
 [hidden]{display:none!important}
@@ -221,7 +221,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical
 <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap">
 <link rel="apple-touch-icon" href="/icon.png">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
@@ -302,13 +302,13 @@ ${shot('profile', 'Profile')}
 <p class="rule"><strong>Ranked by your</strong><span>Vibe</span><span>Budget</span><span>Cuisines</span><span>Allergies &amp; diet</span><span>Walk or drive</span></p>
 
 <div id="features">
-${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you.</em>', text: 'Set your vibe, budget, cuisine, and how far you’re willing to walk or drive. Mesa ranks what’s near you based on your needs.', chips: ['Match %', 'Open now', 'Hidden Gem', 'Local Favorite'], name: 'explore', label: 'Explore' })}
-${feature({ id: 'order', eyebrow: 'Spots', title: 'Know what to <em>order.</em>', text: 'See the crowd favorites and what’s notable on the menu before you walk in. Like it? Save it, add it to a list or drop it into a crawl.', chips: ['Crowd favorites', 'The word on the street', 'As seen in'], name: 'place', label: 'Place page' })}
+${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you.</em>', text: 'Set your vibe, budget, cuisine, and how far you’re willing to walk or drive. Mesa ranks what’s near you and pins it on a map. Drag the map somewhere else and search that area instead.', chips: ['Map and list', 'Search this area', 'Match %', 'Open now'], name: 'explore', label: 'Explore' })}
+${feature({ id: 'order', eyebrow: 'Spots', title: 'Know what to <em>order.</em>', text: 'See why a spot fits you, the crowd favorites and what reviewers say before you walk in. Like it? Save it, add it to a list or drop it into a crawl. Been already? Mark it visited and say how it was.', chips: ['Why it fits you', 'Crowd favorites', 'What people say', 'As seen in'], name: 'place', label: 'Place page' })}
 ${feature({ id: 'wildcard', eyebrow: 'Wildcard', title: "Can’t decide? Just <em>swipe.</em>", text: 'Pick a mood and Mesa deals you a hand of spots that are open now. Swipe right to save or left to pass, and keep going.', chips: ['Open now only', 'Undo a swipe', 'Saves to your profile'], name: 'wildcard', label: 'Wildcard' })}
-${feature({ id: 'crawls', eyebrow: 'Crawls', title: 'Turn an afternoon into a <em>crawl.</em>', text: 'Pick a theme and a vibe and Mesa plans the route. Already know where you want to go? Pick the stops yourself and Mesa can put them in the best order, with the walk between each one.', chips: ['Planned for you', 'Or make your own', 'On foot or by car', 'Open in Maps'], name: 'crawl', label: 'Crawls' })}
+${feature({ id: 'crawls', eyebrow: 'Crawls', title: 'Turn an afternoon into a <em>crawl.</em>', text: 'Pick a theme and a vibe and Mesa plans the route. Already know where you want to go? Pick the stops yourself and Mesa can put them in the best order, with the walk between each one.', chips: ['Planned for you', 'Or make your own', 'Now or later', 'Open in Maps'], name: 'crawl', label: 'Crawls' })}
 ${feature({ id: 'friends', eyebrow: 'Friends', title: 'Plan it with your <em>people.</em>', text: 'Add friends by username or QR code and share a crawl with them. They tap “I’m in”, and you can see who’s coming before you head out.', chips: ['Friends only or anyone with the link', '“I’m in”', 'Start point hidden by default'], name: 'crawl-shared', label: 'A shared crawl' })}
 ${feature({ id: 'lists', eyebrow: 'Lists', title: 'Lists you build <em>together.</em>', text: 'Date night spots, where to take visitors, the best slice in town. Make a list, choose who can add to it, and see who added what.', chips: ['Edit with friends', 'Private, friends or link', 'Added by'], name: 'list', label: 'A shared list' })}
-${feature({ id: 'profile', eyebrow: 'Profile', title: 'Everywhere you’ve saved, in one <em>place.</em>', text: 'Your saved spots by city, the crawls you’ve done and your lists. Send your profile as a link or show the QR code, and friends can add you in a tap.', chips: ['Spots by city', 'Crawls done', 'Share with a QR code'], name: 'profile', label: 'Profile' })}
+${feature({ id: 'profile', eyebrow: 'Profile', title: 'Everywhere you’ve saved, in one <em>place.</em>', text: 'Your saved spots by city and on a map, the places you’ve been, your crawls and lists, and a recap at the start of each month. Friends can add you from a link or QR code.', chips: ['Spots by city', 'Visited', 'Monthly recap', 'Milestones'], name: 'profile', label: 'Profile' })}
 </div>
 
 <div class="values">
