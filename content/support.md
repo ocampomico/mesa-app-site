@@ -20,11 +20,11 @@ Check spam first. Then try again from the sign-in screen: "Forgot password?" sen
 
 ### Mesa can't find my location
 
-Mesa asks for location only while you use the app. If you said no, open your phone's Settings → Mesa → Location and choose "While Using the App". Or skip it: tap the location pill at the top of Explore and pick a city by hand.
+Mesa asks for location only while you use the app. If you said no, open your phone's Settings → Mesa → Location and choose "While Using the App". Or skip it: tap the city name at the top of Explore and pick a city by hand.
 
 ### Can I look at another city?
 
-Yes. Tap the location pill at the top of Explore, then search for a neighborhood or city or pick one from the list. Tap "Use my current location" to come back.
+Yes. Tap the city name at the top of Explore, then search for a neighborhood or city or pick one from the list. Tap "Use my current location" to come back. You can also drag the map on Explore somewhere else and tap "Search this area"; the arrow button on the map brings you back to where you are.
 
 ### What's the swipe the first time I open Mesa?
 
@@ -213,7 +213,7 @@ Profile → Saved, with a chip for each city. The Type menu in front of them nar
 
 ### How do I mark a place I've visited?
 
-Open the place and tap "+ Visited" next to its details, or tap the check next to the heart on any spot in Explore or your saved spots. Then pick how your visit was if you like: Loved it, It was fine or Not for me. Tap it again to change it or to mark it as not visited. Only you see any of it. Loved it nudges your picks toward places like it, and Not for me keeps that place out of the way. On Profile → Saved, the "Visited" chip shows just the saved spots you've visited.
+Tap the check next to the heart, on a place's page or on any spot in Explore or your saved spots. Then pick how your visit was if you like: Loved it, It was fine or Not for me. Tap it again to change it or to mark it as not visited. Only you see any of it. Loved it nudges your picks toward places like it, and Not for me keeps that place out of the way. On Profile → Saved, the "Visited" chip shows just the saved spots you've visited.
 
 ### How do milestones work?
 
