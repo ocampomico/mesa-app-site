@@ -101,7 +101,7 @@ const css = `
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:3px}
-em{font-style:italic;color:inherit}
+em{font-style:normal;color:inherit}
 .wrap{max-width:clamp(1240px,78vw,1720px);margin:0 auto;padding:0 24px}
 .docs{display:grid;gap:8px 72px;grid-template-columns:minmax(0,1fr)}
 .doc{max-width:760px;min-width:0}
@@ -168,10 +168,10 @@ tr:last-child td{border-bottom:0}
 .showcase .p0{z-index:1;transform:translateY(64px) scale(.8)}
 .showcase .p1{z-index:2;transform:translateY(28px) scale(.9)}
 .showcase .p2{z-index:3}
-@media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:44vw;margin:0 -8vw}.showcase .p2{width:52vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
+@media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:34vw;margin:0 -5vw}.showcase .p2{width:42vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
 .phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .feature{display:grid;gap:40px;align-items:center;grid-template-columns:1fr;padding:72px 0 0}
-.feature .phone{margin:0 auto;width:min(80vw,clamp(300px,24vw,480px));border-radius:clamp(36px,3vw,54px)}
+.feature .phone{margin:0 auto;width:min(62vw,clamp(300px,24vw,480px));border-radius:clamp(36px,3vw,54px)}
 .feature h3{font-size:min(46px,max(clamp(24px,3.6vw,32px),1.8vw));line-height:1.15;letter-spacing:-.025em;margin:0 0 14px}
 .feature p{color:var(--muted);max-width:34em;font-size:clamp(16px,calc(1vw + 4px),21px)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:20px 0 0;list-style:none}
@@ -233,7 +233,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical
 <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap">
 <link rel="apple-touch-icon" href="/icon.png">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
