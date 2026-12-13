@@ -28,7 +28,7 @@ Yes. Tap the city name at the top of Explore, then search for a neighborhood or 
 
 ### What's the swipe the first time I open Mesa?
 
-Ten well-rated spots near you. Swipe right on the ones you'd go to and they're saved, so your first list is already picked with them in mind. Swipe left to pass, or tap Skip. It only shows once. If a friend invited you, Explore also starts with a couple of the crawls and lists they share, until you've saved a few spots of your own.
+Ten well-rated spots near you. Swipe right on the ones you'd go to and they're saved, so your first list is already picked with them in mind. That's where Mesa starts learning your taste; you can fine-tune it later in Tasting notes. Swipe left to pass, or tap Skip. It only shows once. If a friend invited you, Explore also starts with a couple of the crawls and lists they share, until you've saved a few spots of your own.
 
 ## Your picks
 
@@ -213,7 +213,7 @@ Profile → Saved, with a chip for each city. The Type menu in front of them nar
 
 ### How do I mark a place I've visited?
 
-Tap the check next to the heart, on a place's page or on any spot in Explore or your saved spots. Then pick how your visit was if you like: Loved it, It was fine or Not for me. Tap it again to change it or to mark it as not visited. Only you see any of it. Loved it nudges your picks toward places like it, and Not for me keeps that place out of the way. On Profile → Saved, the "Visited" chip shows just the saved spots you've visited.
+Tap the check next to the heart, on a place's page or on any spot in Explore or your saved spots. Then pick how your visit was if you like: Loved it, It was fine or Not for me. Tap it again to change it or to mark it as not visited. Only you see any of it. Your rating counts for more than a save: Loved it pulls your picks toward places like it, It was fine moves the place to the bottom of Explore, and Not for me takes it out of Explore, Wildcard and the crawls Mesa plans (search its name to find it again). On Profile → Saved, the "Visited" chip shows just the saved spots you've visited.
 
 ### How do milestones work?
 

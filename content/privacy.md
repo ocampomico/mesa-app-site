@@ -1,6 +1,6 @@
 # Mesa Privacy Policy
 
-_Effective date: December 9, 2026_
+_Effective date: December 13, 2026_
 
 Mesa ("we", "us"), based in California, helps you find food and drink spots and plan crawls. This policy explains what we collect, why, who we share it with, how long we keep it, and the choices you have.
 
@@ -26,7 +26,7 @@ The rest of this page is the detail behind each of those.
 | Lists and sharing | Lists you make (name, description, the places on them, who can edit), who each crawl or list is shared with, crawls from other people you save, "I'm in" on a shared crawl, and likes on other people's crawls and lists | Lists and sharing |
 | Reports | What you report (a person, a crawl or a list), the reason and anything you add | Reviewing reports and keeping Mesa safe |
 | Location | Your device's location while you use the app, or a city you pick | Finding spots near you and planning crawls |
-| Taste preferences | Vibes, budget, cuisines, walk/drive limits, plus anything you type in your own words | Personalizing results |
+| Taste preferences | Vibes, budget, cuisines, walk/drive limits, plus anything you type in your own words. Also the vibes and cravings Mesa works out from what you save and how you rate places, worked out when needed and not stored | Personalizing results |
 | Allergies & diet (optional) | Allergies you pick or type (e.g. shellfish, mushrooms) and diets (vegetarian, vegan, halal, kosher) | Steering suggestions and dishes away from things you can't eat |
 | Activity | Spots and crawls you save, crawls you complete, distance walked on crawls | Your profile, stats and better picks |
 | Places you've been (optional) | Spots you mark "Been here", when you marked them, how it was if you say (loved it, fine, not for me), and a note of what you had if you write one | Better picks and your own milestones. Only you see them |
@@ -97,7 +97,7 @@ Mesa can use AI from Anthropic (Claude) to rank spots for you and plan crawls. I
 
 With AI picks **on**, we send Anthropic:
 
-- your taste preferences, including any allergies and diet and anything you typed in your own words;
+- your taste preferences, including any allergies and diet and anything you typed in your own words (only the ones you set: what Mesa works out from your ratings stays with Mesa);
 - a summary of the kinds of spots you save: counts by type, vibe and price, not the places themselves;
 - what you type into search and into a crawl's "Anything else?" box;
 - the mood you pick, the part of the day and the day of the week;
@@ -169,7 +169,7 @@ Data travels between the app, our server and these providers over encrypted (HTT
 
 - **Delete your account** in the app: Profile → Settings → Delete account. This permanently deletes your profile, photo, preferences, saved spots, places you've been, crawls, lists, friends, stats, browsing signals, and your notification settings and push tokens. Links to things you shared stop working, and your unused invite codes are turned off. If you can't get into the app, see [how to delete your account](/support/#delete-your-account).
 - **Change or remove** your profile details and photo in Profile → Edit profile.
-- **Change your taste**, including allergies and diet, anytime. "Clear all" wipes it.
+- **Change your taste**, including allergies and diet, anytime. "Clear all" wipes what you set. Take off any vibe or craving Mesa picked up and it stays off.
 - **AI picks**: turn it on or off in Settings.
 - **Location**: turn it off in your phone's settings and pick a city by hand instead.
 - **Unsave** any spot or crawl to remove it from your account.
