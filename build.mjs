@@ -101,7 +101,7 @@ const css = `
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:3px}
-em{font-style:normal;color:var(--accent)}
+em{font-style:italic;color:inherit}
 .wrap{max-width:clamp(1240px,78vw,1720px);margin:0 auto;padding:0 24px}
 .docs{display:grid;gap:8px 72px;grid-template-columns:minmax(0,1fr)}
 .doc{max-width:760px;min-width:0}
@@ -131,7 +131,11 @@ button.theme .sun{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) button.theme .sun{display:block}:root:not([data-theme=light]) button.theme .moon{display:none}}
 nav a.btn{color:var(--on-ember);background:var(--ember);padding:10px 16px;border-radius:999px;font-weight:500}
 nav a.btn:hover{background:var(--ember-hover);color:var(--on-ember)}
-@media(max-width:620px){header.site{display:grid;grid-template-columns:1fr auto auto;gap:16px 10px}nav{display:contents}.links{grid-column:1/-1;grid-row:2;gap:20px}nav a.btn{padding:9px 14px}}
+button.menu{display:none;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);cursor:pointer}
+button.menu svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+button.menu:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* Below the width where the whole menu fits on one line, it folds behind a menu button. */
+@media(max-width:680px){header.site{position:relative}button.menu{display:inline-flex}nav{display:none;position:absolute;top:calc(100% - 8px);left:0;right:0;z-index:20;flex-direction:column;align-items:stretch;gap:6px;padding:10px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px -18px rgba(17,17,17,.35)}header.site.open nav{display:flex}.links{flex-direction:column;align-items:stretch;gap:0}.links a{padding:12px 10px;font-size:17px;border-radius:10px}.links a:hover{background:var(--soft)}nav a.btn{text-align:center;padding:13px 16px;font-size:16px;margin-top:4px}nav button.theme{align-self:flex-start;margin:4px 0 2px 4px}}
 main{padding:24px 0 72px}
 h1,h2,h3{font-family:var(--sans);font-weight:600;letter-spacing:-.02em;text-wrap:balance}
 h1{font-size:clamp(30px,5vw,40px);font-weight:700;line-height:1.1;letter-spacing:-.03em;margin:8px 0 18px}
@@ -203,7 +207,7 @@ footer a,footer em{color:var(--faint)}
 // first click saves the opposite of what is showing. The head script runs before
 // paint so a saved choice never flashes the wrong theme.
 const themeInit = `try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}`;
-const themeToggle = `(function(){var b=document.getElementById('theme');if(!b)return;var m=matchMedia('(prefers-color-scheme:dark)');function cur(){return document.documentElement.dataset.theme||(m.matches?'dark':'light')}function sync(){b.setAttribute('aria-label',cur()==='dark'?'Switch to light mode':'Switch to dark mode')}b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}sync()});m.addEventListener('change',sync);sync()})()`;
+const themeToggle = `(function(){var h=document.querySelector('header.site'),mb=document.getElementById('menu');if(h&&mb){function set(o){h.classList.toggle('open',o);mb.setAttribute('aria-expanded',o?'true':'false')}mb.addEventListener('click',function(e){e.stopPropagation();set(!h.classList.contains('open'))});document.addEventListener('click',function(e){if(!h.contains(e.target))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});h.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){set(false)})})}})();(function(){var b=document.getElementById('theme');if(!b)return;var m=matchMedia('(prefers-color-scheme:dark)');function cur(){return document.documentElement.dataset.theme||(m.matches?'dark':'light')}function sync(){b.setAttribute('aria-label',cur()==='dark'?'Switch to light mode':'Switch to dark mode')}b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}sync()});m.addEventListener('change',sync);sync()})()`;
 const themeButton = `<button class="theme" id="theme" type="button" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>`;
 
 function page({ path, title, description, body, noindex = false }) {
@@ -215,7 +219,7 @@ function page({ path, title, description, body, noindex = false }) {
     ]
       .map(([href, label]) => `<a href="${href}"${href === path ? ' aria-current="page"' : ''}>${label}</a>`)
       .join('');
-  // Links in their own group so a phone can put them on a row under the logo and button.
+  // Links in their own group so the menu on a phone can stack them.
   const navHtml = `<span class="links">${nav}</span><a class="btn" href="/#join">Get the app</a>${themeButton}`;
   return `<!doctype html>
 <html lang="en">
@@ -229,7 +233,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical
 <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap">
 <link rel="apple-touch-icon" href="/icon.png">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
@@ -242,7 +246,8 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical
 <div class="wrap">
 <header class="site">
 <a class="brand" href="/"><img src="/mark.svg" alt="" width="34" height="34">mesa</a>
-<nav>${navHtml}</nav>
+<button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav id="site-nav">${navHtml}</nav>
 </header>
 <main>
 ${body}
@@ -289,7 +294,7 @@ ${frame}
 
 const landing = `
 <section class="hero">
-<h1>Find your place at the <em>table.</em></h1>
+<h1>Find your place at the <em>table</em></h1>
 <p class="lede">Mesa finds food and drink spots worth your time. From food crawls to date night with friends, explore it all.</p>
 <div class="ctas" id="join">
 <a class="btn-lg" href="${APP_STORE}">Download on the App Store</a>
@@ -307,23 +312,23 @@ ${shot('profile', 'Profile', 'p0')}
 
 
 <div id="features">
-${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you.</em>', text: 'Mesa learns your taste from the spots you save and how you rate the places you’ve been, then ranks what’s near you and pins it on a map. Set a budget, allergies or how far you’ll go, and it sticks to them. Drag the map somewhere else and search that area instead.', chips: ['Map and list', 'Learns as you go', 'Search this area', 'Match %'], name: 'explore', label: 'Explore' })}
-${feature({ id: 'order', eyebrow: 'Spots', title: 'Know what to <em>order.</em>', text: 'See why a spot fits you, the crowd favorites and what reviewers say before you walk in. Like it? Save it, add it to a list or drop it into a crawl. Been already? Mark it visited and say how it was.', chips: ['Why it fits you', 'Crowd favorites', 'What people say', 'As seen in'], name: 'place', label: 'Place page' })}
-${feature({ id: 'wildcard', eyebrow: 'Wildcard', title: "Can’t decide? Just <em>swipe.</em>", text: 'Pick a mood and Mesa deals you a hand of spots that are open now. Swipe right to save or left to pass, and keep going.', chips: ['Open now only', 'Undo a swipe', 'Saves to your profile'], name: 'wildcard', label: 'Wildcard' })}
-${feature({ id: 'crawls', eyebrow: 'Crawls', title: 'Turn an afternoon into a <em>crawl.</em>', text: 'Pick a theme and a vibe and Mesa plans the route. Already know where you want to go? Pick the stops yourself and Mesa can put them in the best order, with the walk between each one.', chips: ['Planned for you', 'Or make your own', 'Now or later', 'Open in Maps'], name: 'crawl', label: 'Crawls' })}
-${feature({ id: 'friends', eyebrow: 'Friends', title: 'Plan it with your <em>people.</em>', text: 'Add friends by username or QR code and share a crawl with them. They tap “I’m in”, and you can see who’s coming before you head out.', chips: ['Friends only or anyone with the link', '“I’m in”', 'Start point hidden by default'], name: 'crawl-shared', label: 'A shared crawl' })}
-${feature({ id: 'lists', eyebrow: 'Lists', title: 'Lists you build <em>together.</em>', text: 'Date night spots, where to take visitors, the best slice in town. Make a list, choose who can add to it, and see who added what.', chips: ['Edit with friends', 'Private, friends or link', 'Added by'], name: 'list', label: 'A shared list' })}
-${feature({ id: 'profile', eyebrow: 'Profile', title: 'Everywhere you’ve saved, in one <em>place.</em>', text: 'Your saved spots by city and on a map, the places you’ve been, your crawls and lists, and a recap at the start of each month. Friends can add you from a link or QR code.', chips: ['Spots by city', 'Visited', 'Monthly recap', 'Milestones'], name: 'profile', label: 'Profile' })}
+${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you</em>', text: 'Mesa learns your taste from the spots you save and how you rate the places you’ve been, then ranks what’s near you and pins it on a map. Set a budget, allergies or how far you’ll go, and it sticks to them. Drag the map somewhere else and search that area instead.', chips: ['Map and list', 'Learns as you go', 'Search this area', 'Match %'], name: 'explore', label: 'Explore' })}
+${feature({ id: 'order', eyebrow: 'Spots', title: 'Know what to <em>order</em>', text: 'See why a spot fits you, the crowd favorites and what reviewers say before you walk in. Like it? Save it, add it to a list or drop it into a crawl. Been already? Mark it visited and say how it was.', chips: ['Why it fits you', 'Crowd favorites', 'What people say', 'As seen in'], name: 'place', label: 'Place page' })}
+${feature({ id: 'wildcard', eyebrow: 'Wildcard', title: "Can’t decide? Just <em>swipe</em>", text: 'Pick a mood and Mesa deals you a hand of spots that are open now. Swipe right to save or left to pass, and keep going.', chips: ['Open now only', 'Undo a swipe', 'Saves to your profile'], name: 'wildcard', label: 'Wildcard' })}
+${feature({ id: 'crawls', eyebrow: 'Crawls', title: 'Turn an afternoon into a <em>crawl</em>', text: 'Pick a theme and a vibe and Mesa plans the route. Already know where you want to go? Pick the stops yourself and Mesa can put them in the best order, with the walk between each one.', chips: ['Planned for you', 'Or make your own', 'Now or later', 'Open in Maps'], name: 'crawl', label: 'Crawls' })}
+${feature({ id: 'friends', eyebrow: 'Friends', title: 'Plan it with your <em>people</em>', text: 'Add friends by username or QR code and share a crawl with them. They tap “I’m in”, and you can see who’s coming before you head out.', chips: ['Friends only or anyone with the link', '“I’m in”', 'Start point hidden by default'], name: 'crawl-shared', label: 'A shared crawl' })}
+${feature({ id: 'lists', eyebrow: 'Lists', title: 'Lists you build <em>together</em>', text: 'Date night spots, where to take visitors, the best slice in town. Make a list, choose who can add to it, and see who added what.', chips: ['Edit with friends', 'Private, friends or link', 'Added by'], name: 'list', label: 'A shared list' })}
+${feature({ id: 'profile', eyebrow: 'Profile', title: 'Everywhere you’ve saved, in one <em>place</em>', text: 'Your saved spots by city and on a map, the places you’ve been, your crawls and lists, and a recap at the start of each month. Friends can add you from a link or QR code.', chips: ['Spots by city', 'Visited', 'Monthly recap', 'Milestones'], name: 'profile', label: 'Profile' })}
 </div>
 
 <div class="values">
-<div class="value"><h2>Picked for how you <em>eat.</em></h2><p>Add your allergies and diet and Mesa steers suggestions away from obvious conflicts. It can’t promise a dish is allergen-free, so always check with the restaurant.</p></div>
-<div class="value"><h2>Real places, <em>real</em> sources.</h2><p>Hours and addresses come from Google Maps. Dishes and summaries come from public reviews, and press mentions link to the article. Tap a match % to see why a spot made the list.</p></div>
-<div class="value"><h2>AI that you <em>control.</em></h2><p>AI picks help rank spots and plan crawls. They stay off until you say yes, and your name, email and exact location are never sent. Turn them off in Settings and Mesa ranks with its own scoring. <a href="/privacy/#ai-picks">See what’s shared</a>.</p></div>
+<div class="value"><h2>Picked for how you <em>eat</em></h2><p>Add your allergies and diet and Mesa steers suggestions away from obvious conflicts. It can’t promise a dish is allergen-free, so always check with the restaurant.</p></div>
+<div class="value"><h2>Real places, <em>real</em> sources</h2><p>Hours and addresses come from Google Maps. Dishes and summaries come from public reviews, and press mentions link to the article. Tap a match % to see why a spot made the list.</p></div>
+<div class="value"><h2>AI that you <em>control</em></h2><p>AI picks help rank spots and plan crawls. They stay off until you say yes, and your name, email and exact location are never sent. Turn them off in Settings and Mesa ranks with its own scoring. <a href="/privacy/#ai-picks">See what’s shared</a>.</p></div>
 </div>
 
 <section class="closing">
-<h2>Pull up a <em>chair.</em></h2>
+<h2>Pull up a <em>chair</em></h2>
 <p class="lede">Mesa is opening up to a few people at a time. Get the app and use an invite code from a friend, or write to us and we’ll send you one.</p>
 <div class="ctas">
 <a class="btn-lg" href="${APP_STORE}">Download on the App Store</a>
@@ -382,12 +387,12 @@ const handoffPages = {
     title: 'Email confirmed · Mesa',
     deepLink: 'mesa://auth/callback',
     ok: {
-      title: 'Email <em>confirmed.</em>',
+      title: 'Email <em>confirmed</em>',
       text: 'Your account is ready. Open Mesa to keep going.',
       fine: 'On a computer? There’s nothing more to do here. Open Mesa on your phone and sign in.',
     },
     expired: {
-      title: 'That link has <em>expired.</em>',
+      title: 'That link has <em>expired</em>',
       text: 'Confirmation links work once, and they run out after a while. Open Mesa and try signing in. It will offer to send you a new one.',
     },
   }),
@@ -396,12 +401,12 @@ const handoffPages = {
     title: 'Reset your password · Mesa',
     deepLink: 'mesa://reset-password',
     ok: {
-      title: 'Choose a new <em>password.</em>',
+      title: 'Choose a new <em>password</em>',
       text: 'Open Mesa on your phone to set it.',
       fine: 'Opened this on a computer? Open the email again on the phone that has Mesa.',
     },
     expired: {
-      title: 'That link has <em>expired.</em>',
+      title: 'That link has <em>expired</em>',
       text: 'Reset links work once. In Mesa, tap “Forgot password?” to get a new one.',
     },
   }),
@@ -469,16 +474,16 @@ const sharePage = page({
 <section class="hero handoff">
 <p class="lede" id="loading">One moment…</p>
 <div id="gone" hidden>
-<h1>This link isn’t <em>available.</em></h1>
+<h1>This link isn’t <em>available</em></h1>
 <p class="lede">It may have been made private or removed. If a friend sent it, ask them to check how it’s shared.</p>
 </div>
 <div id="profile" hidden>
-<h1>A profile <em>on Mesa.</em></h1>
+<h1>A profile <em>on Mesa</em></h1>
 <p class="lede">Profiles open in the app, for people signed in to Mesa. Open this link on the phone that has Mesa, or get the app first.</p>
 <div class="ctas"><a class="btn-lg" href="${APP_STORE}">Get Mesa</a></div>
 </div>
 <div id="invite" hidden>
-<h1>You’re invited <em>to Mesa.</em></h1>
+<h1>You’re invited <em>to Mesa</em></h1>
 <p class="lede">Mesa is invite-only for now, and a friend saved you a seat. Get the app, then open this link again on your phone, and you’re in. Or sign up and enter this code:</p>
 <p class="invite-code"><span id="code"></span> <button type="button" id="copy" class="btn-sm">Copy</button></p>
 <div class="ctas"><a class="btn-lg" href="${APP_STORE}">Get Mesa</a></div>
@@ -566,7 +571,7 @@ writeFileSync(join(out, 'CNAME'), 'mesamesa.app\n');
 writeFileSync(join(out, '.nojekyll'), '');
 writeFileSync(
   join(out, '404.html'),
-  page({ path: '/404', title: 'Not found · Mesa', description: 'Page not found.', noindex: true, body: '<section class="hero"><h1>Nothing at this <em>table.</em></h1><p class="lede">That page doesn’t exist. <a href="/">Head back home</a>.</p></section>' }),
+  page({ path: '/404', title: 'Not found · Mesa', description: 'Page not found.', noindex: true, body: '<section class="hero"><h1>Nothing at this <em>table</em></h1><p class="lede">That page doesn’t exist. <a href="/">Head back home</a>.</p></section>' }),
 );
 
 if (unfilled && strict) {
