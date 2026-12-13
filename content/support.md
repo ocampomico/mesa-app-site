@@ -34,7 +34,7 @@ Ten well-rated spots near you. Swipe right on the ones you'd go to and they're s
 
 ### How do I change what Mesa suggests?
 
-Tap the round palette button at the top of Explore, or Tasting notes in Settings (the gear at the top right of Profile). Set your vibes, budget, cuisines, allergies and diet, and how far you'll walk or drive. You can add your own words too, like "rooftop" or "dim sum". Your picks update right away.
+You don't have to do anything. Mesa learns from the spots you save, and even more from how you rate the places you've been ("Been here"). What it picks up shows in Tasting notes in Settings (the gear at the top right of Profile): vibes and cravings with a spark and a light tint (the ones you picked yourself are solid). Tap one to make it yours, tap again to take it off. Mesa never turns off something you picked, or turns back on something you turned off. You can also set your vibes, cravings, budget, allergies and diet, and how far you'll walk or drive. You can add your own words too, like "rooftop" or "dim sum". Your picks update right away.
 
 ### What does the match % mean?
 
@@ -191,7 +191,7 @@ A named group of places, like "Date night" or "Birthday dinner options". Make on
 
 ### Can friends add to my list?
 
-Yes. Open the list, tap "Who can edit" and add friends. They can add and remove places; only you can rename, share or delete the list. Once more than one person has added places, the list shows who added each one.
+Yes. Open the list, tap "Who can edit" and add friends. They can add and remove places (tap "Edit list", then the × on a place); only you can rename, share or delete the list. Once more than one person has added places, the list shows who added each one.
 
 ### Who can see my list?
 
