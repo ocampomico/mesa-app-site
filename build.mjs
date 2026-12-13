@@ -102,7 +102,7 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:3px}
 em{font-style:normal;color:var(--accent)}
-.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.wrap{max-width:clamp(1240px,78vw,1720px);margin:0 auto;padding:0 24px}
 .docs{display:grid;gap:8px 72px;grid-template-columns:minmax(0,1fr)}
 .doc{max-width:760px;min-width:0}
 .toc{font:400 14px/1.4 var(--sans);border-bottom:1px solid var(--line);padding:4px 0 18px;margin-bottom:8px}
@@ -118,6 +118,7 @@ header.site{display:flex;align-items:center;justify-content:space-between;paddin
 .brand{display:flex;align-items:center;gap:8px;color:var(--accent);text-decoration:none;font:700 22px/1 var(--sans);letter-spacing:.14em}
 .brand img{width:34px;height:34px}
 nav{display:flex;align-items:center;gap:22px;font:400 15px/1 var(--sans)}
+.links{display:flex;align-items:center;gap:22px}
 nav a{color:var(--muted);text-decoration:none}
 nav a:hover,nav a[aria-current]{color:var(--text)}
 button.theme{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);cursor:pointer}
@@ -130,7 +131,7 @@ button.theme .sun{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) button.theme .sun{display:block}:root:not([data-theme=light]) button.theme .moon{display:none}}
 nav a.btn{color:var(--on-ember);background:var(--ember);padding:10px 16px;border-radius:999px;font-weight:500}
 nav a.btn:hover{background:var(--ember-hover);color:var(--on-ember)}
-@media(max-width:620px){header.site{flex-wrap:wrap;gap:14px 12px}nav{gap:10px 18px;flex-wrap:wrap}nav a.btn{padding:9px 14px}}
+@media(max-width:620px){header.site{display:grid;grid-template-columns:1fr auto auto;gap:16px 10px}nav{display:contents}.links{grid-column:1/-1;grid-row:2;gap:20px}nav a.btn{padding:9px 14px}}
 main{padding:24px 0 72px}
 h1,h2,h3{font-family:var(--sans);font-weight:600;letter-spacing:-.02em;text-wrap:balance}
 h1{font-size:clamp(30px,5vw,40px);font-weight:700;line-height:1.1;letter-spacing:-.03em;margin:8px 0 18px}
@@ -149,8 +150,8 @@ th{font:600 13px var(--sans);color:var(--faint)}
 tr:last-child td{border-bottom:0}
 .eyebrow{display:inline-block;font:500 14px/1 var(--sans);color:var(--faint);margin-bottom:12px}
 .hero{text-align:center;padding:40px 0 8px}
-.hero h1{font-size:clamp(36px,7vw,62px);font-weight:700;line-height:1.05;letter-spacing:-.035em;margin:8px auto 20px;max-width:12em}
-.lede{font-size:clamp(17px,2.2vw,20px);line-height:1.5;color:var(--muted);max-width:30em;margin:0 auto 28px}
+.hero h1{font-size:min(96px,max(clamp(36px,7vw,62px),4.2vw));font-weight:700;line-height:1.05;letter-spacing:-.035em;margin:8px auto 20px;max-width:12em}
+.lede{font-size:min(24px,max(clamp(17px,2.2vw,20px),1.1vw));line-height:1.5;color:var(--muted);max-width:30em;margin:0 auto 28px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
 .btn-lg{display:inline-block;padding:14px 24px;border-radius:999px;background:var(--ember);color:var(--on-ember);text-decoration:none;font:500 15px/1 var(--sans)}
 .btn-lg:hover{background:var(--ember-hover)}
@@ -159,16 +160,16 @@ tr:last-child td{border-bottom:0}
 /* Hero screens: fanned out across the page, Explore in front. Nothing scrolls;
    on a phone the outer pair drops off. */
 .showcase{display:flex;justify-content:center;align-items:flex-start;padding:64px 0 24px;isolation:isolate;margin:0 calc(50% - 50vw);overflow-x:clip}
-.showcase .phone{width:clamp(200px,21vw,360px);border-radius:clamp(26px,2.6vw,44px);margin:0 -1.2vw}
+.showcase .phone{width:clamp(200px,21vw,460px);border-radius:clamp(26px,2.6vw,44px);margin:0 -1.2vw}
 .showcase .p0{z-index:1;transform:translateY(64px) scale(.8)}
 .showcase .p1{z-index:2;transform:translateY(28px) scale(.9)}
 .showcase .p2{z-index:3}
-@media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:41vw;margin:0 -5.5vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
+@media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:44vw;margin:0 -8vw}.showcase .p2{width:52vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
 .phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .feature{display:grid;gap:40px;align-items:center;grid-template-columns:1fr;padding:72px 0 0}
-.feature .phone{margin:0 auto;width:min(380px,80vw);border-radius:44px}
-.feature h3{font-size:clamp(24px,3.6vw,32px);line-height:1.15;letter-spacing:-.025em;margin:0 0 14px}
-.feature p{color:var(--muted);max-width:34em;font-size:clamp(16px,1.4vw,18px)}
+.feature .phone{margin:0 auto;width:min(80vw,clamp(300px,24vw,480px));border-radius:clamp(36px,3vw,54px)}
+.feature h3{font-size:min(46px,max(clamp(24px,3.6vw,32px),1.8vw));line-height:1.15;letter-spacing:-.025em;margin:0 0 14px}
+.feature p{color:var(--muted);max-width:34em;font-size:clamp(16px,calc(1vw + 4px),21px)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:20px 0 0;list-style:none}
 .chips li{margin:0;padding:7px 13px;border-radius:999px;background:var(--soft);font:400 14px/1 var(--sans);color:var(--text)}
 @media(min-width:820px){.feature{grid-template-columns:1fr 1fr;gap:clamp(64px,8vw,140px)}.feature .copy{justify-self:end;max-width:34em}.feature.flip .copy{order:2;justify-self:start}}
@@ -213,7 +214,9 @@ function page({ path, title, description, body, noindex = false }) {
       ['/support/', 'Support'],
     ]
       .map(([href, label]) => `<a href="${href}"${href === path ? ' aria-current="page"' : ''}>${label}</a>`)
-      .join('') + '<a class="btn" href="/#join">Get the app</a>' + themeButton;
+      .join('');
+  // Links in their own group so a phone can put them on a row under the logo and button.
+  const navHtml = `<span class="links">${nav}</span><a class="btn" href="/#join">Get the app</a>${themeButton}`;
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -239,7 +242,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical
 <div class="wrap">
 <header class="site">
 <a class="brand" href="/"><img src="/mark.svg" alt="" width="34" height="34">mesa</a>
-<nav>${nav}</nav>
+<nav>${navHtml}</nav>
 </header>
 <main>
 ${body}
