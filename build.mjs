@@ -155,18 +155,25 @@ tr:last-child td{border-bottom:0}
 .btn-lg{display:inline-block;padding:14px 24px;border-radius:999px;background:var(--ember);color:var(--on-ember);text-decoration:none;font:500 15px/1 var(--sans)}
 .btn-lg:hover{background:var(--ember-hover)}
 .soon{display:inline-block;text-decoration:none;padding:13px 22px;border-radius:999px;border:1px solid var(--control);background:var(--surface);font:500 15px/1 var(--sans);color:var(--text)}
-.shots{display:flex;gap:22px;overflow-x:auto;padding:48px 24px 44px;margin:0 -24px -20px;scroll-snap-type:x proximity;justify-content:safe center}
-.phone{flex:0 0 auto;width:220px;aspect-ratio:9/19;border-radius:30px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;position:relative;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:400 13px/1.35 var(--sans);color:var(--muted)}
+.phone{flex:0 0 auto;width:220px;aspect-ratio:9/19;border-radius:30px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:400 13px/1.35 var(--sans);color:var(--muted)}
+/* Hero screens: fanned out across the page, Explore in front. Nothing scrolls;
+   on a phone the outer pair drops off. */
+.showcase{display:flex;justify-content:center;align-items:flex-start;padding:56px 0 8px;isolation:isolate}
+.showcase .phone{width:clamp(168px,19vw,264px);border-radius:clamp(22px,2.4vw,34px);margin:0 -1.6vw}
+.showcase .p0{z-index:1;transform:translateY(64px) scale(.8)}
+.showcase .p1{z-index:2;transform:translateY(28px) scale(.9)}
+.showcase .p2{z-index:3}
+@media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:38vw;margin:0 -5vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
 .phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .rule{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:6px 20px;padding:0;color:var(--faint);font:400 14px var(--sans);margin:44px 0 0}
 .feature{display:grid;gap:40px;align-items:center;grid-template-columns:1fr;padding:72px 0 0}
 .rule strong{color:var(--text);font-weight:600}
-.feature .phone{margin:0 auto;width:min(260px,70vw)}
+.feature .phone{margin:0 auto;width:min(300px,72vw);border-radius:36px}
 .feature h3{font-size:clamp(24px,3.6vw,32px);line-height:1.15;letter-spacing:-.025em;margin:0 0 14px}
-.feature p{color:var(--muted);max-width:32em}
+.feature p{color:var(--muted);max-width:34em;font-size:clamp(16px,1.4vw,18px)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:20px 0 0;list-style:none}
 .chips li{margin:0;padding:7px 13px;border-radius:999px;background:var(--soft);font:400 14px/1 var(--sans);color:var(--text)}
-@media(min-width:820px){.feature{grid-template-columns:1fr 1fr;gap:96px}.feature .copy{justify-self:end;max-width:32em}.feature.flip .copy{order:2;justify-self:start}}
+@media(min-width:820px){.feature{grid-template-columns:1fr 1fr;gap:clamp(64px,8vw,140px)}.feature .copy{justify-self:end;max-width:34em}.feature.flip .copy{order:2;justify-self:start}}
 .values{margin-top:96px;display:grid;gap:16px}
 .value{padding:32px;border:1px solid var(--line);border-radius:20px;background:var(--surface);display:grid;gap:12px;align-content:start}
 .value h2{margin:0;padding:0;border:0;font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.025em}
@@ -253,10 +260,10 @@ ${body}
 // Phone frames: drop a PNG/JPG named as below into static/shots/ and the
 // screen appears. A screen with no screenshot yet is left off the page, and so
 // is the feature section that goes with it, rather than showing an empty frame.
-const shot = (name, label) => {
+const shot = (name, label, cls = '') => {
   for (const ext of ['png', 'jpg', 'webp']) {
     if (existsSync(join(root, 'static', 'shots', `${name}.${ext}`))) {
-      return `<div class="phone"><img src="/shots/${name}.${ext}" alt="${esc(label)} screen in Mesa" loading="lazy"></div>`;
+      return `<div class="phone${cls ? ` ${cls}` : ''}"><img src="/shots/${name}.${ext}" alt="${esc(label)} screen in Mesa" loading="lazy"></div>`;
     }
   }
   return '';
@@ -289,20 +296,18 @@ const landing = `
 </div>
 </section>
 
-<div class="shots" aria-label="Mesa app screens">
-${shot('explore', 'Explore')}
-${shot('place', 'Place page')}
-${shot('wildcard', 'Wildcard')}
-${shot('crawl', 'Crawls')}
-${shot('crawl-shared', 'A shared crawl')}
-${shot('list', 'A shared list')}
-${shot('profile', 'Profile')}
+<div class="showcase" aria-label="Mesa app screens">
+${shot('crawl', 'Crawls', 'p0')}
+${shot('place', 'Place page', 'p1')}
+${shot('explore', 'Explore', 'p2')}
+${shot('wildcard', 'Wildcard', 'p1')}
+${shot('profile', 'Profile', 'p0')}
 </div>
 
-<p class="rule"><strong>Ranked by your</strong><span>Vibe</span><span>Budget</span><span>Cuisines</span><span>Allergies &amp; diet</span><span>Walk or drive</span></p>
+<p class="rule"><strong>Learns from</strong><span>What you save</span><span>How you rate places</span><strong>Steer it with</strong><span>Budget</span><span>Allergies &amp; diet</span><span>Walk or drive</span></p>
 
 <div id="features">
-${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you.</em>', text: 'Set your vibe, budget, cuisine, and how far you’re willing to walk or drive. Mesa ranks what’s near you and pins it on a map. Drag the map somewhere else and search that area instead.', chips: ['Map and list', 'Search this area', 'Match %', 'Open now'], name: 'explore', label: 'Explore' })}
+${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you.</em>', text: 'Mesa learns your taste from the spots you save and how you rate the places you’ve been, then ranks what’s near you and pins it on a map. Set a budget, allergies or how far you’ll go, and it sticks to them. Drag the map somewhere else and search that area instead.', chips: ['Map and list', 'Learns as you go', 'Search this area', 'Match %'], name: 'explore', label: 'Explore' })}
 ${feature({ id: 'order', eyebrow: 'Spots', title: 'Know what to <em>order.</em>', text: 'See why a spot fits you, the crowd favorites and what reviewers say before you walk in. Like it? Save it, add it to a list or drop it into a crawl. Been already? Mark it visited and say how it was.', chips: ['Why it fits you', 'Crowd favorites', 'What people say', 'As seen in'], name: 'place', label: 'Place page' })}
 ${feature({ id: 'wildcard', eyebrow: 'Wildcard', title: "Can’t decide? Just <em>swipe.</em>", text: 'Pick a mood and Mesa deals you a hand of spots that are open now. Swipe right to save or left to pass, and keep going.', chips: ['Open now only', 'Undo a swipe', 'Saves to your profile'], name: 'wildcard', label: 'Wildcard' })}
 ${feature({ id: 'crawls', eyebrow: 'Crawls', title: 'Turn an afternoon into a <em>crawl.</em>', text: 'Pick a theme and a vibe and Mesa plans the route. Already know where you want to go? Pick the stops yourself and Mesa can put them in the best order, with the walk between each one.', chips: ['Planned for you', 'Or make your own', 'Now or later', 'Open in Maps'], name: 'crawl', label: 'Crawls' })}
