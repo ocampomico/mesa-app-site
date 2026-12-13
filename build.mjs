@@ -98,7 +98,7 @@ const css = `
 :root[data-theme=dark]{--bg:#111111;--surface:#1B1B1B;--soft:rgba(250,250,250,.08);--text:#FAFAFA;--muted:rgba(250,250,250,.7);--faint:rgba(250,250,250,.55);--line:rgba(250,250,250,.1);--control:rgba(250,250,250,.2);--on-ember:#FAFAFA;--accent:#F0A98A;--shadow:none;color-scheme:dark}
 :root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:3px}
 em{font-style:normal;color:var(--accent)}
@@ -158,17 +158,15 @@ tr:last-child td{border-bottom:0}
 .phone{flex:0 0 auto;width:220px;aspect-ratio:9/19;border-radius:30px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:400 13px/1.35 var(--sans);color:var(--muted)}
 /* Hero screens: fanned out across the page, Explore in front. Nothing scrolls;
    on a phone the outer pair drops off. */
-.showcase{display:flex;justify-content:center;align-items:flex-start;padding:56px 0 8px;isolation:isolate}
-.showcase .phone{width:clamp(168px,19vw,264px);border-radius:clamp(22px,2.4vw,34px);margin:0 -1.6vw}
+.showcase{display:flex;justify-content:center;align-items:flex-start;padding:64px 0 24px;isolation:isolate;margin:0 calc(50% - 50vw);overflow-x:clip}
+.showcase .phone{width:clamp(200px,21vw,360px);border-radius:clamp(26px,2.6vw,44px);margin:0 -1.2vw}
 .showcase .p0{z-index:1;transform:translateY(64px) scale(.8)}
 .showcase .p1{z-index:2;transform:translateY(28px) scale(.9)}
 .showcase .p2{z-index:3}
-@media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:38vw;margin:0 -5vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
+@media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:41vw;margin:0 -5.5vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
 .phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.rule{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:6px 20px;padding:0;color:var(--faint);font:400 14px var(--sans);margin:44px 0 0}
 .feature{display:grid;gap:40px;align-items:center;grid-template-columns:1fr;padding:72px 0 0}
-.rule strong{color:var(--text);font-weight:600}
-.feature .phone{margin:0 auto;width:min(300px,72vw);border-radius:36px}
+.feature .phone{margin:0 auto;width:min(380px,80vw);border-radius:44px}
 .feature h3{font-size:clamp(24px,3.6vw,32px);line-height:1.15;letter-spacing:-.025em;margin:0 0 14px}
 .feature p{color:var(--muted);max-width:34em;font-size:clamp(16px,1.4vw,18px)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:20px 0 0;list-style:none}
@@ -304,7 +302,6 @@ ${shot('wildcard', 'Wildcard', 'p1')}
 ${shot('profile', 'Profile', 'p0')}
 </div>
 
-<p class="rule"><strong>Learns from</strong><span>What you save</span><span>How you rate places</span><strong>Steer it with</strong><span>Budget</span><span>Allergies &amp; diet</span><span>Walk or drive</span></p>
 
 <div id="features">
 ${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you.</em>', text: 'Mesa learns your taste from the spots you save and how you rate the places you’ve been, then ranks what’s near you and pins it on a map. Set a budget, allergies or how far you’ll go, and it sticks to them. Drag the map somewhere else and search that area instead.', chips: ['Map and list', 'Learns as you go', 'Search this area', 'Match %'], name: 'explore', label: 'Explore' })}
