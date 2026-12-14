@@ -22,7 +22,8 @@ const strict = process.argv.includes('--strict');
 
 const SITE = 'https://mesamesa.app';
 const EMAIL = 'support@mesamesa.app';
-const APP_STORE = 'https://apps.apple.com/app/id6834204245';
+const APP_ID = '6834204245';
+const APP_STORE = `https://apps.apple.com/app/id${APP_ID}`;
 const API = (process.env.MESA_API_URL || 'https://mesa-api.rdcaabvvaacfm.us-east-1.cs.amazonlightsail.com').replace(/\/$/, '');
 const BUNDLE_ID = 'app.mesamesa.mobile';
 
@@ -159,6 +160,9 @@ tr:last-child td{border-bottom:0}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
 .btn-lg{display:inline-block;padding:14px 24px;border-radius:999px;background:var(--ember);color:var(--on-ember);text-decoration:none;font:500 15px/1 var(--sans)}
 .btn-lg:hover{background:var(--ember-hover)}
+.badge{display:inline-flex;line-height:0}.badge img{height:48px;width:auto}.badge .on-dark{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .badge .on-light{display:none}:root:not([data-theme=light]) .badge .on-dark{display:inline}}
+:root[data-theme=dark] .badge .on-light{display:none}:root[data-theme=dark] .badge .on-dark{display:inline}
 .soon{display:inline-block;text-decoration:none;padding:13px 22px;border-radius:999px;border:1px solid var(--control);background:var(--surface);font:500 15px/1 var(--sans);color:var(--text)}
 .phone{flex:0 0 auto;width:220px;aspect-ratio:9/19;border-radius:30px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:400 13px/1.35 var(--sans);color:var(--muted)}
 /* Hero screens: fanned out across the page, Explore in front. Nothing scrolls;
@@ -170,7 +174,7 @@ tr:last-child td{border-bottom:0}
 .showcase .p2{z-index:3}
 @media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:30vw;margin:0 -4.5vw}.showcase .p2{width:37vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
 .phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.feature{display:grid;gap:40px;align-items:center;grid-template-columns:1fr;padding:72px 0 0}
+.feature{display:grid;gap:32px;align-items:center;grid-template-columns:1fr;padding:clamp(40px,5vw,56px) 0 0}
 .feature .phone{margin:0 auto;width:min(55vw,clamp(260px,21vw,420px));border-radius:clamp(36px,3vw,54px)}
 .feature h3{font-size:min(46px,max(clamp(24px,3.6vw,32px),1.8vw));line-height:1.15;letter-spacing:-.025em;margin:0 0 14px}
 .feature p{color:var(--muted);max-width:34em;font-size:clamp(16px,calc(1vw + 4px),21px)}
@@ -232,7 +236,14 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical
 <link rel="apple-touch-icon" href="/icon.png">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="${SITE}/icon.png">
+<meta property="og:image" content="${SITE}/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="${SITE}${path}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${SITE}/og.png">
+<meta name="apple-itunes-app" content="app-id=${APP_ID}">
 <meta name="color-scheme" content="light dark">
 <script>${themeInit}</script>
 <style>${css}</style>
@@ -258,13 +269,25 @@ ${body}
 `;
 }
 
+// Apple's "Download on the App Store" badge (black for light, white for dark),
+// from https://developer.apple.com/app-store/marketing/guidelines/ — drop
+// app-store-black.svg and app-store-white.svg into static/ and every download
+// button becomes the badge. Until then it's a text button.
+const hasBadge = ['black', 'white'].every((c) => existsSync(join(root, 'static', `app-store-${c}.svg`)));
+const download = (label = 'Download on the App Store') =>
+  hasBadge
+    ? `<a class="badge" href="${APP_STORE}" aria-label="${label}"><img class="on-light" src="/app-store-black.svg" alt="" width="144" height="48"><img class="on-dark" src="/app-store-white.svg" alt="" width="144" height="48"></a>`
+    : `<a class="btn-lg" href="${APP_STORE}">${label}</a>`;
+
 // Phone frames: drop a PNG/JPG named as below into static/shots/ and the
 // screen appears. A screen with no screenshot yet is left off the page, and so
 // is the feature section that goes with it, rather than showing an empty frame.
-const shot = (name, label, cls = '') => {
-  for (const ext of ['png', 'jpg', 'webp']) {
+const shot = (name, label, cls = '', eager = false) => {
+  for (const ext of ['webp', 'jpg', 'png']) {
     if (existsSync(join(root, 'static', 'shots', `${name}.${ext}`))) {
-      return `<div class="phone${cls ? ` ${cls}` : ''}"><img src="/shots/${name}.${ext}" alt="${esc(label)} screen in Mesa" loading="lazy"></div>`;
+      // Sized so the page doesn't jump as they load; the front hero screen loads first.
+      const load = eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
+      return `<div class="phone${cls ? ` ${cls}` : ''}"><img src="/shots/${name}.${ext}" alt="${esc(label)} screen in Mesa" width="598" height="1300" ${load} decoding="async"></div>`;
     }
   }
   return '';
@@ -292,23 +315,24 @@ const landing = `
 <h1>Find your place at the <em>table</em></h1>
 <p class="lede">Food and drink spots worth your time, picked for your taste.</p>
 <div class="ctas" id="join">
-<a class="btn-lg" href="${APP_STORE}">Download on the App Store</a>
+${download()}
 <a class="soon" href="mailto:${EMAIL}?subject=Mesa%20invite">Ask for an invite</a>
 </div>
+<p class="fine">Invite-only for now. Have a code from a friend? You’re in.</p>
 </section>
 
 <div class="showcase" aria-label="Mesa app screens">
 ${shot('crawl', 'Crawls', 'p0')}
 ${shot('place', 'Place page', 'p1')}
-${shot('explore', 'Explore', 'p2')}
+${shot('explore', 'Explore', 'p2', true)}
 ${shot('wildcard', 'Wildcard', 'p1')}
 ${shot('profile', 'Profile', 'p0')}
 </div>
 
 
 <div id="features">
-${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you</em>', text: 'Mesa learns from what you save and rate, and sticks to your budget and allergies.', chips: ['Map and list', 'Learns as you go', 'Search this area'], name: 'explore', label: 'Explore' })}
 ${feature({ id: 'order', eyebrow: 'Spots', title: 'Know what to <em>order</em>', text: 'See what to order and why a spot fits you before you go.', chips: ['Why it fits you', 'Crowd favorites', 'As seen in'], name: 'place', label: 'Place page' })}
+${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you</em>', text: 'Mesa learns from what you save and rate, and sticks to your budget and allergies.', chips: ['Map and list', 'Learns as you go', 'Search this area'], name: 'explore', label: 'Explore' })}
 ${feature({ id: 'wildcard', eyebrow: 'Wildcard', title: "Can’t decide? Just <em>swipe</em>", text: 'Pick a mood and swipe through spots that are open now.', chips: ['Open now only', 'Undo a swipe', 'Saves to your profile'], name: 'wildcard', label: 'Wildcard' })}
 ${feature({ id: 'crawls', eyebrow: 'Crawls', title: 'Turn an afternoon into a <em>crawl</em>', text: 'Pick a theme and Mesa plans the route, or choose the stops yourself.', chips: ['Planned for you', 'Or make your own', 'Open in Maps'], name: 'crawl', label: 'Crawls' })}
 ${feature({ id: 'friends', eyebrow: 'Friends', title: 'Plan it with your <em>people</em>', text: 'Share a crawl and see who’s in before you head out.', chips: ['Friends or link', '“I’m in”', 'Start point hidden'], name: 'crawl-shared', label: 'A shared crawl' })}
@@ -320,7 +344,7 @@ ${feature({ id: 'profile', eyebrow: 'Profile', title: 'Everywhere you’ve saved
 <h2>Pull up a <em>chair</em></h2>
 <p class="lede">Mesa is invite-only for now. Use a friend’s code, or ask us for one.</p>
 <div class="ctas">
-<a class="btn-lg" href="${APP_STORE}">Download on the App Store</a>
+${download()}
 <a class="soon" href="mailto:${EMAIL}?subject=Mesa%20invite">Ask for an invite</a>
 </div>
 </section>
