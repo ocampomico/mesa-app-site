@@ -295,7 +295,7 @@ ${frame}
 const landing = `
 <section class="hero">
 <h1>Find your place at the <em>table</em></h1>
-<p class="lede">Mesa finds food and drink spots worth your time. From food crawls to date night with friends, explore it all.</p>
+<p class="lede">Food and drink spots worth your time, picked for your taste.</p>
 <div class="ctas" id="join">
 <a class="btn-lg" href="${APP_STORE}">Download on the App Store</a>
 <a class="soon" href="mailto:${EMAIL}?subject=Mesa%20invite">Ask for an invite</a>
@@ -312,24 +312,24 @@ ${shot('profile', 'Profile', 'p0')}
 
 
 <div id="features">
-${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you</em>', text: 'Mesa learns your taste from the spots you save and how you rate the places you’ve been, then ranks what’s near you and pins it on a map. Set a budget, allergies or how far you’ll go, and it sticks to them. Drag the map somewhere else and search that area instead.', chips: ['Map and list', 'Learns as you go', 'Search this area', 'Match %'], name: 'explore', label: 'Explore' })}
-${feature({ id: 'order', eyebrow: 'Spots', title: 'Know what to <em>order</em>', text: 'See why a spot fits you, the crowd favorites and what reviewers say before you walk in. Like it? Save it, add it to a list or drop it into a crawl. Been already? Mark it visited and say how it was.', chips: ['Why it fits you', 'Crowd favorites', 'What people say', 'As seen in'], name: 'place', label: 'Place page' })}
-${feature({ id: 'wildcard', eyebrow: 'Wildcard', title: "Can’t decide? Just <em>swipe</em>", text: 'Pick a mood and Mesa deals you a hand of spots that are open now. Swipe right to save or left to pass, and keep going.', chips: ['Open now only', 'Undo a swipe', 'Saves to your profile'], name: 'wildcard', label: 'Wildcard' })}
-${feature({ id: 'crawls', eyebrow: 'Crawls', title: 'Turn an afternoon into a <em>crawl</em>', text: 'Pick a theme and a vibe and Mesa plans the route. Already know where you want to go? Pick the stops yourself and Mesa can put them in the best order, with the walk between each one.', chips: ['Planned for you', 'Or make your own', 'Now or later', 'Open in Maps'], name: 'crawl', label: 'Crawls' })}
-${feature({ id: 'friends', eyebrow: 'Friends', title: 'Plan it with your <em>people</em>', text: 'Add friends by username or QR code and share a crawl with them. They tap “I’m in”, and you can see who’s coming before you head out.', chips: ['Friends only or anyone with the link', '“I’m in”', 'Start point hidden by default'], name: 'crawl-shared', label: 'A shared crawl' })}
-${feature({ id: 'lists', eyebrow: 'Lists', title: 'Lists you build <em>together</em>', text: 'Date night spots, where to take visitors, the best slice in town. Make a list, choose who can add to it, and see who added what.', chips: ['Edit with friends', 'Private, friends or link', 'Added by'], name: 'list', label: 'A shared list' })}
-${feature({ id: 'profile', eyebrow: 'Profile', title: 'Everywhere you’ve saved, in one <em>place</em>', text: 'Your saved spots by city and on a map, the places you’ve been, your crawls and lists, and a recap at the start of each month. Friends can add you from a link or QR code.', chips: ['Spots by city', 'Visited', 'Monthly recap', 'Milestones'], name: 'profile', label: 'Profile' })}
+${feature({ id: 'explore', eyebrow: 'Explore', title: 'Spots near you, ranked for <em>you</em>', text: 'Mesa learns from what you save and rate, and sticks to your budget and allergies.', chips: ['Map and list', 'Learns as you go', 'Search this area'], name: 'explore', label: 'Explore' })}
+${feature({ id: 'order', eyebrow: 'Spots', title: 'Know what to <em>order</em>', text: 'See what to order and why a spot fits you before you go.', chips: ['Why it fits you', 'Crowd favorites', 'As seen in'], name: 'place', label: 'Place page' })}
+${feature({ id: 'wildcard', eyebrow: 'Wildcard', title: "Can’t decide? Just <em>swipe</em>", text: 'Pick a mood and swipe through spots that are open now.', chips: ['Open now only', 'Undo a swipe', 'Saves to your profile'], name: 'wildcard', label: 'Wildcard' })}
+${feature({ id: 'crawls', eyebrow: 'Crawls', title: 'Turn an afternoon into a <em>crawl</em>', text: 'Pick a theme and Mesa plans the route, or choose the stops yourself.', chips: ['Planned for you', 'Or make your own', 'Open in Maps'], name: 'crawl', label: 'Crawls' })}
+${feature({ id: 'friends', eyebrow: 'Friends', title: 'Plan it with your <em>people</em>', text: 'Share a crawl and see who’s in before you head out.', chips: ['Friends or link', '“I’m in”', 'Start point hidden'], name: 'crawl-shared', label: 'A shared crawl' })}
+${feature({ id: 'lists', eyebrow: 'Lists', title: 'Lists you build <em>together</em>', text: 'Make a list and let friends add to it.', chips: ['Edit with friends', 'Private or shared', 'Added by'], name: 'list', label: 'A shared list' })}
+${feature({ id: 'profile', eyebrow: 'Profile', title: 'Everywhere you’ve saved, in one <em>place</em>', text: 'Your saves, visits, crawls and lists, with a recap every month.', chips: ['Spots by city', 'Monthly recap', 'Milestones'], name: 'profile', label: 'Profile' })}
 </div>
 
 <div class="values">
-<div class="value"><h2>Picked for how you <em>eat</em></h2><p>Add your allergies and diet and Mesa steers suggestions away from obvious conflicts. It can’t promise a dish is allergen-free, so always check with the restaurant.</p></div>
-<div class="value"><h2>Real places, <em>real</em> sources</h2><p>Hours and addresses come from Google Maps. Dishes and summaries come from public reviews, and press mentions link to the article. Tap a match % to see why a spot made the list.</p></div>
-<div class="value"><h2>AI that you <em>control</em></h2><p>AI picks help rank spots and plan crawls. They stay off until you say yes, and your name, email and exact location are never sent. Turn them off in Settings and Mesa ranks with its own scoring. <a href="/privacy/#ai-picks">See what’s shared</a>.</p></div>
+<div class="value"><h2>Picked for how you <em>eat</em></h2><p>Mesa steers clear of your allergies and diet. It can’t promise a dish is allergen-free, so check with the restaurant.</p></div>
+<div class="value"><h2>Real places, <em>real</em> sources</h2><p>Hours from Google Maps, dishes from public reviews, press with a link to the article.</p></div>
+<div class="value"><h2>AI that you <em>control</em></h2><p>AI picks stay off until you say yes, and never see your name, email or exact location. <a href="/privacy/#ai-picks">See what’s shared</a>.</p></div>
 </div>
 
 <section class="closing">
 <h2>Pull up a <em>chair</em></h2>
-<p class="lede">Mesa is opening up to a few people at a time. Get the app and use an invite code from a friend, or write to us and we’ll send you one.</p>
+<p class="lede">Mesa is invite-only for now. Use a friend’s code, or ask us for one.</p>
 <div class="ctas">
 <a class="btn-lg" href="${APP_STORE}">Download on the App Store</a>
 <a class="soon" href="mailto:${EMAIL}?subject=Mesa%20invite">Ask for an invite</a>
