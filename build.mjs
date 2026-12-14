@@ -164,7 +164,7 @@ tr:last-child td{border-bottom:0}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .badge .on-light{display:none}:root:not([data-theme=light]) .badge .on-dark{display:inline}}
 :root[data-theme=dark] .badge .on-light{display:none}:root[data-theme=dark] .badge .on-dark{display:inline}
 .soon{display:inline-block;text-decoration:none;padding:13px 22px;border-radius:999px;border:1px solid var(--control);background:var(--surface);font:500 15px/1 var(--sans);color:var(--text)}
-.phone{flex:0 0 auto;width:220px;aspect-ratio:9/17;border-radius:30px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:400 13px/1.35 var(--sans);color:var(--muted)}
+.phone{flex:0 0 auto;width:220px;aspect-ratio:9/15.5;border-radius:30px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:400 13px/1.35 var(--sans);color:var(--muted)}
 /* Hero screens: fanned out across the page, Explore in front. Nothing scrolls;
    on a phone the outer pair drops off. */
 .showcase{display:flex;justify-content:center;align-items:flex-start;padding:64px 0 24px;isolation:isolate;margin:0 calc(50% - 50vw);overflow-x:clip}
