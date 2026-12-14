@@ -164,14 +164,14 @@ tr:last-child td{border-bottom:0}
 /* Hero screens: fanned out across the page, Explore in front. Nothing scrolls;
    on a phone the outer pair drops off. */
 .showcase{display:flex;justify-content:center;align-items:flex-start;padding:64px 0 24px;isolation:isolate;margin:0 calc(50% - 50vw);overflow-x:clip}
-.showcase .phone{width:clamp(200px,21vw,460px);border-radius:clamp(26px,2.6vw,44px);margin:0 -1.2vw}
+.showcase .phone{width:clamp(180px,18.5vw,400px);border-radius:clamp(26px,2.6vw,44px);margin:0 -1.2vw}
 .showcase .p0{z-index:1;transform:translateY(64px) scale(.8)}
 .showcase .p1{z-index:2;transform:translateY(28px) scale(.9)}
 .showcase .p2{z-index:3}
-@media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:34vw;margin:0 -5vw}.showcase .p2{width:42vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
+@media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:30vw;margin:0 -4.5vw}.showcase .p2{width:37vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
 .phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .feature{display:grid;gap:40px;align-items:center;grid-template-columns:1fr;padding:72px 0 0}
-.feature .phone{margin:0 auto;width:min(62vw,clamp(300px,24vw,480px));border-radius:clamp(36px,3vw,54px)}
+.feature .phone{margin:0 auto;width:min(55vw,clamp(260px,21vw,420px));border-radius:clamp(36px,3vw,54px)}
 .feature h3{font-size:min(46px,max(clamp(24px,3.6vw,32px),1.8vw));line-height:1.15;letter-spacing:-.025em;margin:0 0 14px}
 .feature p{color:var(--muted);max-width:34em;font-size:clamp(16px,calc(1vw + 4px),21px)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:20px 0 0;list-style:none}
