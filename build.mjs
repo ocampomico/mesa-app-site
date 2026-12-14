@@ -177,11 +177,6 @@ tr:last-child td{border-bottom:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:20px 0 0;list-style:none}
 .chips li{margin:0;padding:7px 13px;border-radius:999px;background:var(--soft);font:400 14px/1 var(--sans);color:var(--text)}
 @media(min-width:820px){.feature{grid-template-columns:1fr 1fr;gap:clamp(64px,8vw,140px)}.feature .copy{justify-self:end;max-width:34em}.feature.flip .copy{order:2;justify-self:start}}
-.values{margin-top:96px;display:grid;gap:16px}
-.value{padding:32px;border:1px solid var(--line);border-radius:20px;background:var(--surface);display:grid;gap:12px;align-content:start}
-.value h2{margin:0;padding:0;border:0;font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.025em}
-.value p{margin:0;color:var(--muted)}
-@media(min-width:900px){.values{grid-template-columns:repeat(3,1fr);gap:20px}}
 .closing{text-align:center;padding:88px 0 8px}
 .closing h2{border:0;margin:0 auto 16px;padding:0;font-size:clamp(30px,5vw,44px);font-weight:700;line-height:1.08;letter-spacing:-.03em;max-width:12em}
 footer{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--faint);font:400 14px var(--sans);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
@@ -319,12 +314,6 @@ ${feature({ id: 'crawls', eyebrow: 'Crawls', title: 'Turn an afternoon into a <e
 ${feature({ id: 'friends', eyebrow: 'Friends', title: 'Plan it with your <em>people</em>', text: 'Share a crawl and see who’s in before you head out.', chips: ['Friends or link', '“I’m in”', 'Start point hidden'], name: 'crawl-shared', label: 'A shared crawl' })}
 ${feature({ id: 'lists', eyebrow: 'Lists', title: 'Lists you build <em>together</em>', text: 'Make a list and let friends add to it.', chips: ['Edit with friends', 'Private or shared', 'Added by'], name: 'list', label: 'A shared list' })}
 ${feature({ id: 'profile', eyebrow: 'Profile', title: 'Everywhere you’ve saved, in one <em>place</em>', text: 'Your saves, visits, crawls and lists, with a recap every month.', chips: ['Spots by city', 'Monthly recap', 'Milestones'], name: 'profile', label: 'Profile' })}
-</div>
-
-<div class="values">
-<div class="value"><h2>Picked for how you <em>eat</em></h2><p>Mesa steers clear of your allergies and diet. It can’t promise a dish is allergen-free, so check with the restaurant.</p></div>
-<div class="value"><h2>Real places, <em>real</em> sources</h2><p>Hours from Google Maps, dishes from public reviews, press with a link to the article.</p></div>
-<div class="value"><h2>AI that you <em>control</em></h2><p>AI picks stay off until you say yes, and never see your name, email or exact location. <a href="/privacy/#ai-picks">See what’s shared</a>.</p></div>
 </div>
 
 <section class="closing">
