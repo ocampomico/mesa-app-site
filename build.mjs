@@ -164,7 +164,7 @@ tr:last-child td{border-bottom:0}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .badge .on-light{display:none}:root:not([data-theme=light]) .badge .on-dark{display:inline}}
 :root[data-theme=dark] .badge .on-light{display:none}:root[data-theme=dark] .badge .on-dark{display:inline}
 .soon{display:inline-block;text-decoration:none;padding:13px 22px;border-radius:999px;border:1px solid var(--control);background:var(--surface);font:500 15px/1 var(--sans);color:var(--text)}
-.phone{flex:0 0 auto;width:220px;aspect-ratio:9/19;border-radius:30px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:400 13px/1.35 var(--sans);color:var(--muted)}
+.phone{flex:0 0 auto;width:220px;aspect-ratio:9/17;border-radius:30px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;font:400 13px/1.35 var(--sans);color:var(--muted)}
 /* Hero screens: fanned out across the page, Explore in front. Nothing scrolls;
    on a phone the outer pair drops off. */
 .showcase{display:flex;justify-content:center;align-items:flex-start;padding:64px 0 24px;isolation:isolate;margin:0 calc(50% - 50vw);overflow-x:clip}
@@ -173,7 +173,7 @@ tr:last-child td{border-bottom:0}
 .showcase .p1{z-index:2;transform:translateY(28px) scale(.9)}
 .showcase .p2{z-index:3}
 @media(max-width:720px){.showcase .p0{display:none}.showcase .phone{width:30vw;margin:0 -4.5vw}.showcase .p2{width:37vw}.showcase .p1{transform:translateY(24px) scale(.86)}}
-.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
 .feature{display:grid;gap:32px;align-items:center;grid-template-columns:1fr;padding:clamp(40px,5vw,56px) 0 0}
 .feature .phone{margin:0 auto;width:min(55vw,clamp(260px,21vw,420px));border-radius:clamp(36px,3vw,54px)}
 .feature h3{font-size:min(46px,max(clamp(24px,3.6vw,32px),1.8vw));line-height:1.15;letter-spacing:-.025em;margin:0 0 14px}
