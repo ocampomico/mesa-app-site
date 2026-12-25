@@ -43,7 +43,7 @@ It's how well a spot fits what you told Mesa: your vibes, budget, cravings and h
 ### What do the badges mean?
 
 - **Michelin-Recognized**: listed in the Michelin Guide, with a star, a Bib Gourmand or a recommendation.
-- **Buzzworthy**: featured by food writers. The place page links to the coverage under "As seen in".
+- **Buzzworthy**: on a published list or the winner of an award. The place page shows which ones under "As seen in".
 - **Local Favorite**: rated 4.5 stars or higher by 500 or more reviewers.
 - **Hidden Gem**: rated 4.6 stars or higher, with fewer than 150 reviews so far.
 
