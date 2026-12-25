@@ -159,6 +159,7 @@ Data travels between the app, our server and these providers over encrypted (HTT
 | Browsing signals (spots opened or swiped away) | 90 days |
 | Places you've marked "Been here" | Until you take the mark back or delete your account |
 | Push token and notification settings | Until you sign out on that phone, turn notifications off for Mesa in your phone's settings, or delete your account |
+| Which places your notifications have mentioned, so they don't repeat | One year, or until you delete your account |
 | Daily usage counts per account | 90 days |
 | Crash reports (Sentry) | Up to 90 days |
 | Server logs (no request contents) | Up to 3 days |
