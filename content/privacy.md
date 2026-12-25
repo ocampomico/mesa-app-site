@@ -1,6 +1,6 @@
 # Mesa Privacy Policy
 
-_Effective date: December 13, 2026_
+_Effective date: December 25, 2026_
 
 Mesa ("we", "us"), based in California, helps you find food and drink spots and plan crawls. This policy explains what we collect, why, who we share it with, how long we keep it, and the choices you have.
 
@@ -111,7 +111,7 @@ Anthropic deletes API inputs and outputs from its systems within 30 days, except
 
 ### AI that isn't about you
 
-Separately from AI picks, Mesa uses Anthropic and Google Gemini to summarize a place's public reviews and to look for press coverage of it. For this we send the place's name, address and public reviews. Nothing about you is included, so this runs whether AI picks is on or off.
+Separately from AI picks, Mesa uses Anthropic to summarize a place's public reviews. For this we send the place's name, address and public reviews. Nothing about you is included, so this runs whether AI picks is on or off.
 
 ## What stays on your phone
 
@@ -131,11 +131,11 @@ We share data only with service providers that run Mesa for us:
 - **Google Maps Platform (Places API)**: we send search areas and search terms to find places, and what you type into the location picker to suggest cities. Place details, photos and reviews come from Google.
 - **Google Maps (in the app)**: the maps for crawl routes and saved spots are drawn by Google's map software on your phone, which talks to Google directly under [Google's privacy policy](https://policies.google.com/privacy).
 - **Anthropic (Claude AI)**, for AI picks, only if you turn them on. See [AI picks](#ai-picks) for exactly what is sent.
-- **Anthropic and Google Gemini (AI), public place data only**, as described above.
+- **Anthropic (Claude AI), public place data only**, to summarize reviews, as described above.
 - **Sentry** receives crash reports (described above), stored in the United States.
 - **Apple / Google sign-in**, if you choose them.
 
-Some things leave Mesa only because you ask them to: "Take me there" and "Open route in Maps" open Apple Maps or Google Maps (you pick) with the names and addresses of the spot or the crawl's stops, sharing a spot, crawl, list or invite code goes through your phone's share sheet, and press links open in your browser.
+Some things leave Mesa only because you ask them to: "Take me there" and "Open route in Maps" open Apple Maps or Google Maps (you pick) with the names and addresses of the spot or the crawl's stops, sharing a spot, crawl, list or invite code goes through your phone's share sheet, and "As seen in" links open in your browser.
 
 Other people on Mesa see what you share with them, as described under [Friends and sharing](#friends-and-sharing).
 
